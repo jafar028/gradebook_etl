@@ -1,0 +1,223 @@
+2026-02-26 16:24:47,672 | INFO | Logging initialized
+2026-02-26 16:24:47,672 | INFO | Log file: logs/gradebook_20260226_162447.log
+2026-02-26 16:24:47,672 | INFO | Starting consolidation
+2026-02-26 16:24:47,672 | INFO | Input directory: /Users/researchanddevelopment4/Documents/unifying_gradebook/drive-download-20260224T130230Z-1-001/April 2025 Exams Grade Book/JANUARY 2024 COHORT (SEPTEMBER 2024 DE)
+2026-02-26 16:24:47,672 | INFO | All .xlsx found: 54 | Eligible after filtering: 54
+2026-02-26 16:24:47,672 | INFO | Gradebook: April 2025 Exams Grade Book | Cohort Folder: JANUARY 2024 COHORT (SEPTEMBER 2024 DE)
+2026-02-26 16:24:47,672 | INFO | [1/54] Processing: April 2025 Grades-ACC202_.xlsx
+2026-02-26 16:24:47,744 | INFO | Using sheet: NEW
+2026-02-26 16:24:47,751 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:47,760 | INFO | Extracted rows: 6
+2026-02-26 16:24:47,760 | INFO | [2/54] Processing: April 2025 Grades-ACC204_.xlsx
+2026-02-26 16:24:47,764 | INFO | Using sheet: NEW
+2026-02-26 16:24:47,768 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:47,775 | INFO | Extracted rows: 40
+2026-02-26 16:24:47,775 | INFO | [3/54] Processing: April 2025 Grades-ACC206_.xlsx
+2026-02-26 16:24:47,779 | INFO | Using sheet: NEW
+2026-02-26 16:24:47,784 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:47,791 | INFO | Extracted rows: 41
+2026-02-26 16:24:47,791 | INFO | [4/54] Processing: April 2025 Grades-ACC212_.xlsx
+2026-02-26 16:24:47,794 | INFO | Using sheet: NEW
+2026-02-26 16:24:47,799 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:47,806 | INFO | Extracted rows: 40
+2026-02-26 16:24:47,806 | INFO | [5/54] Processing: April 2025 Grades-ACC216_.xlsx
+2026-02-26 16:24:47,810 | INFO | Using sheet: NEW
+2026-02-26 16:24:47,815 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:24:47,823 | INFO | Extracted rows: 60
+2026-02-26 16:24:47,823 | INFO | [6/54] Processing: April 2025 Grades-BCH202_.xlsx
+2026-02-26 16:24:47,841 | INFO | Using sheet: NEW
+2026-02-26 16:24:47,853 | WARNING | Skipping April 2025 Grades-BCH202_.xlsx — Processing error: Missing identity columns ['Student']
+2026-02-26 16:24:47,853 | INFO | [7/54] Processing: April 2025 Grades-BUA 206.xlsx
+2026-02-26 16:24:47,862 | INFO | Using sheet: NEW
+2026-02-26 16:24:47,872 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:47,888 | INFO | Extracted rows: 165
+2026-02-26 16:24:47,888 | INFO | [8/54] Processing: April 2025 Grades-BUA202_.xlsx
+2026-02-26 16:24:47,897 | INFO | Using sheet: NEW
+2026-02-26 16:24:47,907 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:47,929 | INFO | Extracted rows: 162
+2026-02-26 16:24:47,929 | INFO | [9/54] Processing: April 2025 Grades-BUA204_.xlsx
+2026-02-26 16:24:47,938 | INFO | Using sheet: NEW
+2026-02-26 16:24:47,948 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:47,963 | INFO | Extracted rows: 158
+2026-02-26 16:24:47,963 | INFO | [10/54] Processing: April 2025 Grades-BUA216_.xlsx
+2026-02-26 16:24:47,970 | INFO | Using sheet: NEW
+2026-02-26 16:24:47,979 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:47,992 | INFO | Extracted rows: 163
+2026-02-26 16:24:47,992 | INFO | [11/54] Processing: April 2025 Grades-BUA218_.xlsx
+2026-02-26 16:24:48,001 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,018 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,033 | INFO | Extracted rows: 163
+2026-02-26 16:24:48,033 | INFO | [12/54] Processing: April 2025 Grades-COS202_.xlsx
+2026-02-26 16:24:48,055 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,078 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,118 | INFO | Extracted rows: 462
+2026-02-26 16:24:48,118 | INFO | [13/54] Processing: April 2025 Grades-CSC204 DTS204_.xlsx
+2026-02-26 16:24:48,131 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,145 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 10
+2026-02-26 16:24:48,174 | INFO | Extracted rows: 180
+2026-02-26 16:24:48,174 | INFO | [14/54] Processing: April 2025 Grades-CYB204_.xlsx
+2026-02-26 16:24:48,182 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,191 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,205 | INFO | Extracted rows: 149
+2026-02-26 16:24:48,205 | INFO | [15/54] Processing: April 2025 Grades-DTS202_.xlsx
+2026-02-26 16:24:48,211 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,216 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 10
+2026-02-26 16:24:48,226 | INFO | Extracted rows: 59
+2026-02-26 16:24:48,226 | INFO | [16/54] Processing: April 2025 Grades-DTS206_.xlsx
+2026-02-26 16:24:48,231 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,237 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,245 | INFO | Extracted rows: 58
+2026-02-26 16:24:48,246 | INFO | [17/54] Processing: April 2025 Grades-ECO202_.xlsx
+2026-02-26 16:24:48,249 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,255 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,262 | INFO | Extracted rows: 45
+2026-02-26 16:24:48,262 | INFO | [18/54] Processing: April 2025 Grades-ECO204_.xlsx
+2026-02-26 16:24:48,266 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,280 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,289 | INFO | Extracted rows: 46
+2026-02-26 16:24:48,289 | INFO | [19/54] Processing: April 2025 Grades-ECO206_.xlsx
+2026-02-26 16:24:48,293 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,299 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,306 | INFO | Extracted rows: 44
+2026-02-26 16:24:48,306 | INFO | [20/54] Processing: April 2025 Grades-ECO208_.xlsx
+2026-02-26 16:24:48,310 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,316 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,323 | INFO | Extracted rows: 44
+2026-02-26 16:24:48,323 | INFO | [21/54] Processing: April 2025 Grades-ECO212_.xlsx
+2026-02-26 16:24:48,327 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,332 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,339 | INFO | Extracted rows: 46
+2026-02-26 16:24:48,339 | INFO | [22/54] Processing: April 2025 Grades-ECO214_.xlsx
+2026-02-26 16:24:48,341 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,344 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,349 | INFO | Extracted rows: 6
+2026-02-26 16:24:48,349 | INFO | [23/54] Processing: April 2025 Grades-ECO216_.xlsx
+2026-02-26 16:24:48,354 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,359 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,366 | INFO | Extracted rows: 42
+2026-02-26 16:24:48,366 | INFO | [24/54] Processing: April 2025 Grades-ENT_312.xlsx
+2026-02-26 16:24:48,369 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,374 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,380 | INFO | Extracted rows: 32
+2026-02-26 16:24:48,380 | INFO | [25/54] Processing: April 2025 Grades-GST212_.xlsx
+2026-02-26 16:24:48,431 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,481 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,552 | INFO | Extracted rows: 1052
+2026-02-26 16:24:48,552 | INFO | [26/54] Processing: April 2025 Grades-GST224_.xlsx
+2026-02-26 16:24:48,562 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,567 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,574 | INFO | Extracted rows: 40
+2026-02-26 16:24:48,574 | INFO | [27/54] Processing: April 2025 Grades-GST312_.xlsx
+2026-02-26 16:24:48,578 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,582 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:24:48,589 | INFO | Extracted rows: 44
+2026-02-26 16:24:48,589 | INFO | [28/54] Processing: April 2025 Grades-IFT212_.xlsx
+2026-02-26 16:24:48,612 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,634 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,679 | INFO | Extracted rows: 465
+2026-02-26 16:24:48,679 | INFO | [29/54] Processing: April 2025 Grades-INS_204.xlsx
+2026-02-26 16:24:48,694 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,708 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,738 | INFO | Extracted rows: 282
+2026-02-26 16:24:48,738 | INFO | [30/54] Processing: April 2025 Grades-MIVA-NSC316_.xlsx
+2026-02-26 16:24:48,743 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,748 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:24:48,754 | INFO | Extracted rows: 42
+2026-02-26 16:24:48,755 | INFO | [31/54] Processing: April 2025 Grades-MTH202_.xlsx
+2026-02-26 16:24:48,768 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,783 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,807 | INFO | Extracted rows: 251
+2026-02-26 16:24:48,807 | INFO | [32/54] Processing: April 2025 Grades-MTH204_.xlsx
+2026-02-26 16:24:48,827 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,842 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,867 | INFO | Extracted rows: 272
+2026-02-26 16:24:48,867 | INFO | [33/54] Processing: April 2025 Grades-NSC302_.xlsx
+2026-02-26 16:24:48,870 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,874 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,880 | INFO | Extracted rows: 38
+2026-02-26 16:24:48,880 | INFO | [34/54] Processing: April 2025 Grades-NSC306_.xlsx
+2026-02-26 16:24:48,884 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,888 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:24:48,895 | INFO | Extracted rows: 41
+2026-02-26 16:24:48,895 | INFO | [35/54] Processing: April 2025 Grades-NSC308_.xlsx
+2026-02-26 16:24:48,899 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,903 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:24:48,910 | INFO | Extracted rows: 41
+2026-02-26 16:24:48,910 | INFO | [36/54] Processing: April 2025 Grades-NSC312_.xlsx
+2026-02-26 16:24:48,913 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,917 | INFO | Detected — CA cols: 1 | Exam idx: 6 | Final Score idx: 9
+2026-02-26 16:24:48,923 | INFO | Extracted rows: 42
+2026-02-26 16:24:48,923 | INFO | [37/54] Processing: April 2025 Grades-NSC314_.xlsx
+2026-02-26 16:24:48,926 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,938 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,944 | INFO | Extracted rows: 38
+2026-02-26 16:24:48,944 | INFO | [38/54] Processing: April 2025 Grades-PAD202_.xlsx
+2026-02-26 16:24:48,949 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,955 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,965 | INFO | Extracted rows: 93
+2026-02-26 16:24:48,965 | INFO | [39/54] Processing: April 2025 Grades-PAD204_.xlsx
+2026-02-26 16:24:48,970 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,975 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:48,985 | INFO | Extracted rows: 92
+2026-02-26 16:24:48,985 | INFO | [40/54] Processing: April 2025 Grades-PAD206_.xlsx
+2026-02-26 16:24:48,989 | INFO | Using sheet: NEW
+2026-02-26 16:24:48,995 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:49,006 | INFO | Extracted rows: 91
+2026-02-26 16:24:49,006 | INFO | [41/54] Processing: April 2025 Grades-PAD208_.xlsx
+2026-02-26 16:24:49,011 | INFO | Using sheet: NEW
+2026-02-26 16:24:49,017 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:49,027 | INFO | Extracted rows: 93
+2026-02-26 16:24:49,027 | INFO | [42/54] Processing: April 2025 Grades-PAD212_.xlsx
+2026-02-26 16:24:49,032 | INFO | Using sheet: NEW
+2026-02-26 16:24:49,038 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:49,055 | INFO | Extracted rows: 92
+2026-02-26 16:24:49,055 | INFO | [43/54] Processing: April 2025 Grades-PAD214_.xlsx
+2026-02-26 16:24:49,060 | INFO | Using sheet: NEW
+2026-02-26 16:24:49,065 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:49,072 | INFO | Extracted rows: 16
+2026-02-26 16:24:49,072 | INFO | [44/54] Processing: April 2025 Grades-PHA302_.xlsx
+2026-02-26 16:24:49,075 | INFO | Using sheet: NEW
+2026-02-26 16:24:49,079 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:49,086 | INFO | Extracted rows: 38
+2026-02-26 16:24:49,086 | INFO | [45/54] Processing: April 2025 Grades-PHS202_.xlsx
+2026-02-26 16:24:49,095 | INFO | Using sheet: NEW
+2026-02-26 16:24:49,106 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:49,123 | INFO | Extracted rows: 249
+2026-02-26 16:24:49,123 | INFO | [46/54] Processing: April 2025 Grades-PHS204_.xlsx
+2026-02-26 16:24:49,133 | INFO | Using sheet: NEW
+2026-02-26 16:24:49,150 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:49,168 | INFO | Extracted rows: 248
+2026-02-26 16:24:49,168 | INFO | [47/54] Processing: April 2025 Grades-PHS206_.xlsx
+2026-02-26 16:24:49,176 | INFO | Using sheet: NEW
+2026-02-26 16:24:49,185 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:49,200 | INFO | Extracted rows: 181
+2026-02-26 16:24:49,200 | INFO | [48/54] Processing: April 2025 Grades-PHS208_.xlsx
+2026-02-26 16:24:49,208 | INFO | Using sheet: NEW
+2026-02-26 16:24:49,217 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:49,232 | INFO | Extracted rows: 180
+2026-02-26 16:24:49,232 | INFO | [49/54] Processing: April 2025 Grades-PHS210_.xlsx
+2026-02-26 16:24:49,246 | INFO | Using sheet: NEW
+2026-02-26 16:24:49,255 | INFO | Detected — CA cols: 1 | Exam idx: 7 | Final Score idx: 8
+2026-02-26 16:24:49,268 | INFO | Extracted rows: 181
+2026-02-26 16:24:49,268 | INFO | [50/54] Processing: April 2025 Grades-PHY202_.xlsx
+2026-02-26 16:24:49,276 | INFO | Using sheet: NEW
+2026-02-26 16:24:49,284 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:49,298 | INFO | Extracted rows: 122
+2026-02-26 16:24:49,298 | INFO | [51/54] Processing: April 2025 Grades-PIO212_.xlsx
+2026-02-26 16:24:49,309 | INFO | Using sheet: NEW
+2026-02-26 16:24:49,322 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:49,348 | INFO | Extracted rows: 246
+2026-02-26 16:24:49,348 | INFO | [52/54] Processing: April 2025 Grades-SEN206_.xlsx
+2026-02-26 16:24:49,356 | INFO | Using sheet: NEW
+2026-02-26 16:24:49,364 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:49,376 | INFO | Extracted rows: 116
+2026-02-26 16:24:49,376 | INFO | [53/54] Processing: April 2025 Grades-SEN212_.xlsx
+2026-02-26 16:24:49,383 | INFO | Using sheet: NEW
+2026-02-26 16:24:49,390 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:49,401 | INFO | Extracted rows: 86
+2026-02-26 16:24:49,401 | INFO | [54/54] Processing: April 2025 Grades-SSC202__.xlsx
+2026-02-26 16:24:49,405 | INFO | Using sheet: NEW
+2026-02-26 16:24:49,410 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:24:49,425 | INFO | Extracted rows: 45
+2026-02-26 16:24:49,428 | WARNING | Skipped report written: skipped_workbooks.csv (1 files)
+2026-02-26 16:24:49,453 | INFO | ✅ Consolidation complete. Output rows: 7028 | Output: consolidated_gradebook.csv

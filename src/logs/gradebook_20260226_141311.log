@@ -1,0 +1,132 @@
+2026-02-26 14:13:11,942 | INFO | Logging initialized
+2026-02-26 14:13:11,942 | INFO | Log file: logs/gradebook_20260226_141311.log
+2026-02-26 14:13:11,943 | INFO | Starting consolidation
+2026-02-26 14:13:11,943 | INFO | Input directory: /Users/researchanddevelopment4/Documents/unifying_gradebook/drive-download-20260224T130230Z-1-001/April 2025 Exams Grade Book/SEPTEMBER 2023 COHORT (MAY 2024 DE)
+2026-02-26 14:13:11,943 | INFO | Files detected: 47
+2026-02-26 14:13:11,943 | INFO | [1/47] Processing April 2025 Grades-ACC301_.xlsx
+2026-02-26 14:13:12,010 | INFO | Using sheet: (ACC 301)
+2026-02-26 14:13:12,023 | INFO | Extracted 14 rows from April 2025 Grades-ACC301_.xlsx
+2026-02-26 14:13:12,023 | INFO | [2/47] Processing April 2025 Grades-ACC303_.xlsx
+2026-02-26 14:13:12,025 | INFO | Using sheet: (ACC 303)
+2026-02-26 14:13:12,033 | INFO | Extracted 12 rows from April 2025 Grades-ACC303_.xlsx
+2026-02-26 14:13:12,034 | INFO | [3/47] Processing April 2025 Grades-ACC305_.xlsx
+2026-02-26 14:13:12,036 | INFO | Using sheet: (ACC 305)
+2026-02-26 14:13:12,045 | INFO | Extracted 14 rows from April 2025 Grades-ACC305_.xlsx
+2026-02-26 14:13:12,045 | INFO | [4/47] Processing April 2025 Grades-ACC307_.xlsx
+2026-02-26 14:13:12,047 | INFO | Using sheet: (ACC 307)
+2026-02-26 14:13:12,055 | INFO | Extracted 13 rows from April 2025 Grades-ACC307_.xlsx
+2026-02-26 14:13:12,055 | INFO | [5/47] Processing April 2025 Grades-ACC311_.xlsx
+2026-02-26 14:13:12,058 | INFO | Using sheet: (ACC 311)
+2026-02-26 14:13:12,067 | INFO | Extracted 14 rows from April 2025 Grades-ACC311_.xlsx
+2026-02-26 14:13:12,067 | INFO | [6/47] Processing April 2025 Grades-ACC315_.xlsx
+2026-02-26 14:13:12,069 | INFO | Using sheet: (ACC 315)
+2026-02-26 14:13:12,077 | INFO | Extracted 14 rows from April 2025 Grades-ACC315_.xlsx
+2026-02-26 14:13:12,077 | INFO | [7/47] Processing April 2025 Grades-ACC317_.xlsx
+2026-02-26 14:13:12,079 | INFO | Using sheet: (ACC 317)
+2026-02-26 14:13:12,087 | INFO | Extracted 14 rows from April 2025 Grades-ACC317_.xlsx
+2026-02-26 14:13:12,087 | INFO | [8/47] Processing April 2025 Grades-BUA303_.xlsx
+2026-02-26 14:13:12,092 | INFO | Using sheet: (BUA 303)
+2026-02-26 14:13:12,106 | INFO | Extracted 56 rows from April 2025 Grades-BUA303_.xlsx
+2026-02-26 14:13:12,106 | INFO | [9/47] Processing April 2025 Grades-BUA305_.xlsx
+2026-02-26 14:13:12,111 | INFO | Using sheet: (BUA 305)
+2026-02-26 14:13:12,124 | INFO | Extracted 55 rows from April 2025 Grades-BUA305_.xlsx
+2026-02-26 14:13:12,124 | INFO | [10/47] Processing April 2025 Grades-BUA307_.xlsx
+2026-02-26 14:13:12,129 | INFO | Using sheet: (BUA 307)
+2026-02-26 14:13:12,143 | INFO | Extracted 55 rows from April 2025 Grades-BUA307_.xlsx
+2026-02-26 14:13:12,143 | INFO | [11/47] Processing April 2025 Grades-BUA313_.xlsx
+2026-02-26 14:13:12,154 | INFO | Using sheet: (BUA 313)
+2026-02-26 14:13:12,167 | INFO | Extracted 52 rows from April 2025 Grades-BUA313_.xlsx
+2026-02-26 14:13:12,167 | INFO | [12/47] Processing April 2025 Grades-BUA319_.xlsx
+2026-02-26 14:13:12,172 | INFO | Using sheet: (BUA 319)
+2026-02-26 14:13:12,185 | INFO | Extracted 55 rows from April 2025 Grades-BUA319_.xlsx
+2026-02-26 14:13:12,186 | INFO | [13/47] Processing April 2025 Grades-BUA321_.xlsx
+2026-02-26 14:13:12,190 | INFO | Using sheet: (BUA 321)
+2026-02-26 14:13:12,203 | INFO | Extracted 53 rows from April 2025 Grades-BUA321_.xlsx
+2026-02-26 14:13:12,203 | INFO | [14/47] Processing April 2025 Grades-BUA323_.xlsx
+2026-02-26 14:13:12,207 | INFO | Using sheet: (BUA 323)
+2026-02-26 14:13:12,220 | INFO | Extracted 54 rows from April 2025 Grades-BUA323_.xlsx
+2026-02-26 14:13:12,221 | INFO | [15/47] Processing April 2025 Grades-CSC301 DTS 301_.xlsx
+2026-02-26 14:13:12,233 | INFO | Using sheet: (CSC 301)
+2026-02-26 14:13:12,273 | INFO | Extracted 193 rows from April 2025 Grades-CSC301 DTS 301_.xlsx
+2026-02-26 14:13:12,273 | INFO | [16/47] Processing April 2025 Grades-CSC301_.xlsx
+2026-02-26 14:13:12,281 | WARNING | Skipping April 2025 Grades-CSC301_.xlsx — No worksheet name starts with '('
+2026-02-26 14:13:12,281 | INFO | [17/47] Processing April 2025 Grades-CSC303_(1).xlsx
+2026-02-26 14:13:12,284 | WARNING | Skipping April 2025 Grades-CSC303_(1).xlsx — No worksheet name starts with '('
+2026-02-26 14:13:12,284 | INFO | [18/47] Processing April 2025 Grades-CSC303_.xlsx
+2026-02-26 14:13:12,288 | WARNING | Skipping April 2025 Grades-CSC303_.xlsx — No worksheet name starts with '('
+2026-02-26 14:13:12,288 | INFO | [19/47] Processing April 2025 Grades-CSC309_.xlsx
+2026-02-26 14:13:12,293 | WARNING | Skipping April 2025 Grades-CSC309_.xlsx — No worksheet name starts with '('
+2026-02-26 14:13:12,293 | INFO | [20/47] Processing April 2025 Grades-CYB201_.xlsx
+2026-02-26 14:13:12,303 | WARNING | Skipping April 2025 Grades-CYB201_.xlsx — No worksheet name starts with '('
+2026-02-26 14:13:12,303 | INFO | [21/47] Processing April 2025 Grades-CYB301_.xlsx
+2026-02-26 14:13:12,307 | INFO | Using sheet: (CYB 301)
+2026-02-26 14:13:12,319 | INFO | Extracted 53 rows from April 2025 Grades-CYB301_.xlsx
+2026-02-26 14:13:12,319 | INFO | [22/47] Processing April 2025 Grades-CYB303_.xlsx
+2026-02-26 14:13:12,322 | INFO | Using sheet: (CYB 303)
+2026-02-26 14:13:12,334 | INFO | Extracted 56 rows from April 2025 Grades-CYB303_.xlsx
+2026-02-26 14:13:12,334 | INFO | [23/47] Processing April 2025 Grades-CYB305_.xlsx
+2026-02-26 14:13:12,338 | INFO | Using sheet: (CYB 305)
+2026-02-26 14:13:12,349 | INFO | Extracted 48 rows from April 2025 Grades-CYB305_.xlsx
+2026-02-26 14:13:12,350 | INFO | [24/47] Processing April 2025 Grades-CYB307_.xlsx
+2026-02-26 14:13:12,353 | WARNING | Skipping April 2025 Grades-CYB307_.xlsx — No worksheet name starts with '('
+2026-02-26 14:13:12,353 | INFO | [25/47] Processing April 2025 Grades-CYB309_.xlsx
+2026-02-26 14:13:12,355 | WARNING | Skipping April 2025 Grades-CYB309_.xlsx — No worksheet name starts with '('
+2026-02-26 14:13:12,355 | INFO | [26/47] Processing April 2025 Grades-DTS305_.xlsx
+2026-02-26 14:13:12,365 | WARNING | Skipping April 2025 Grades-DTS305_.xlsx — No worksheet name starts with '('
+2026-02-26 14:13:12,366 | INFO | [27/47] Processing April 2025 Grades-DTS319_.xlsx
+2026-02-26 14:13:12,368 | INFO | Using sheet: (DTS 319)
+2026-02-26 14:13:12,378 | INFO | Extracted 27 rows from April 2025 Grades-DTS319_.xlsx
+2026-02-26 14:13:12,378 | INFO | [28/47] Processing April 2025 Grades-ECO301_.xlsx
+2026-02-26 14:13:12,380 | INFO | Using sheet: (ECO 301)
+2026-02-26 14:13:12,389 | INFO | Extracted 18 rows from April 2025 Grades-ECO301_.xlsx
+2026-02-26 14:13:12,389 | INFO | [29/47] Processing April 2025 Grades-ECO303_.xlsx
+2026-02-26 14:13:12,391 | INFO | Using sheet: (ECO 303)
+2026-02-26 14:13:12,399 | INFO | Extracted 17 rows from April 2025 Grades-ECO303_.xlsx
+2026-02-26 14:13:12,400 | INFO | [30/47] Processing April 2025 Grades-ECO305_.xlsx
+2026-02-26 14:13:12,402 | WARNING | Skipping April 2025 Grades-ECO305_.xlsx — No worksheet name starts with '('
+2026-02-26 14:13:12,402 | INFO | [31/47] Processing April 2025 Grades-ECO307_.xlsx
+2026-02-26 14:13:12,404 | WARNING | Skipping April 2025 Grades-ECO307_.xlsx — No worksheet name starts with '('
+2026-02-26 14:13:12,404 | INFO | [32/47] Processing April 2025 Grades-ECO309_.xlsx
+2026-02-26 14:13:12,407 | INFO | Using sheet: (ECO 309)
+2026-02-26 14:13:12,415 | INFO | Extracted 16 rows from April 2025 Grades-ECO309_.xlsx
+2026-02-26 14:13:12,415 | INFO | [33/47] Processing April 2025 Grades-ECO311_.xlsx
+2026-02-26 14:13:12,418 | INFO | Using sheet: (ECO 311)
+2026-02-26 14:13:12,427 | INFO | Extracted 18 rows from April 2025 Grades-ECO311_.xlsx
+2026-02-26 14:13:12,427 | INFO | [34/47] Processing April 2025 Grades-ICT305_.xlsx
+2026-02-26 14:13:12,435 | INFO | Using sheet: (ICT 305)
+2026-02-26 14:13:12,459 | INFO | Extracted 128 rows from April 2025 Grades-ICT305_.xlsx
+2026-02-26 14:13:12,459 | INFO | [35/47] Processing April 2025 Grades-MIVA-DTS317_.xlsx
+2026-02-26 14:13:12,462 | WARNING | Skipping April 2025 Grades-MIVA-DTS317_.xlsx — No worksheet name starts with '('
+2026-02-26 14:13:12,462 | INFO | [36/47] Processing April 2025 Grades-MIVA-SEN_305.xlsx
+2026-02-26 14:13:12,465 | INFO | Using sheet: (SEN 305)
+2026-02-26 14:13:12,477 | INFO | Extracted 61 rows from April 2025 Grades-MIVA-SEN_305.xlsx
+2026-02-26 14:13:12,477 | INFO | [37/47] Processing April 2025 Grades-PAD301__.xlsx
+2026-02-26 14:13:12,480 | WARNING | Skipping April 2025 Grades-PAD301__.xlsx — No worksheet name starts with '('
+2026-02-26 14:13:12,480 | INFO | [38/47] Processing April 2025 Grades-PAD303_.xlsx
+2026-02-26 14:13:12,482 | WARNING | Skipping April 2025 Grades-PAD303_.xlsx — No worksheet name starts with '('
+2026-02-26 14:13:12,482 | INFO | [39/47] Processing April 2025 Grades-PAD305_.xlsx
+2026-02-26 14:13:12,485 | WARNING | Skipping April 2025 Grades-PAD305_.xlsx — No worksheet name starts with '('
+2026-02-26 14:13:12,485 | INFO | [40/47] Processing April 2025 Grades-PAD307_.xlsx
+2026-02-26 14:13:12,488 | WARNING | Skipping April 2025 Grades-PAD307_.xlsx — No worksheet name starts with '('
+2026-02-26 14:13:12,488 | INFO | [41/47] Processing April 2025 Grades-PAD309_.xlsx
+2026-02-26 14:13:12,491 | WARNING | Skipping April 2025 Grades-PAD309_.xlsx — No worksheet name starts with '('
+2026-02-26 14:13:12,491 | INFO | [42/47] Processing April 2025 Grades-PAD311_.xlsx
+2026-02-26 14:13:12,493 | WARNING | Skipping April 2025 Grades-PAD311_.xlsx — No worksheet name starts with '('
+2026-02-26 14:13:12,493 | INFO | [43/47] Processing April 2025 Grades-PAD313_.xlsx
+2026-02-26 14:13:12,496 | WARNING | Skipping April 2025 Grades-PAD313_.xlsx — No worksheet name starts with '('
+2026-02-26 14:13:12,496 | INFO | [44/47] Processing April 2025 Grades-SEN301_.xlsx
+2026-02-26 14:13:12,508 | INFO | Using sheet: (SEN 301)
+2026-02-26 14:13:12,523 | INFO | Extracted 58 rows from April 2025 Grades-SEN301_.xlsx
+2026-02-26 14:13:12,523 | INFO | [45/47] Processing April 2025 Grades-SEN311_.xlsx
+2026-02-26 14:13:12,527 | INFO | Using sheet: (SEN 311)
+2026-02-26 14:13:12,540 | INFO | Extracted 62 rows from April 2025 Grades-SEN311_.xlsx
+2026-02-26 14:13:12,540 | INFO | [46/47] Processing April 2025 Grades-SSC301_.xlsx
+2026-02-26 14:13:12,542 | INFO | Using sheet: (SSC 301)
+2026-02-26 14:13:12,551 | INFO | Extracted 17 rows from April 2025 Grades-SSC301_.xlsx
+2026-02-26 14:13:12,551 | INFO | [47/47] Processing Copy of April 2025 Grades-CYB201_.xlsx
+2026-02-26 14:13:12,562 | INFO | Using sheet: (CYB 201)
+2026-02-26 14:13:12,592 | INFO | Extracted 164 rows from Copy of April 2025 Grades-CYB201_.xlsx
+2026-02-26 14:13:12,595 | WARNING | Skipped report written: skipped_workbooks.csv (18 files)
+2026-02-26 14:13:12,600 | INFO | ✅ Consolidation complete.
+2026-02-26 14:13:12,600 | INFO | Output rows: 1411
+2026-02-26 14:13:12,600 | INFO | Output file: consolidated_gradebook.csv

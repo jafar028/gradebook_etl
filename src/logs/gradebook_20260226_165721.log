@@ -1,0 +1,8 @@
+2026-02-26 16:57:21,319 | INFO | Logging initialized | Log file: logs/gradebook_20260226_165721.log
+2026-02-26 16:57:21,319 | INFO | Starting consolidation
+2026-02-26 16:57:21,319 | INFO | Input directory: /Users/researchanddevelopment4/Documents/unifying_gradebook/drive-download-20260224T130230Z-1-001/August 2025 Exams Grade book/Computing courses with new labs
+2026-02-26 16:57:21,319 | INFO | All .xlsx found: 1 | Eligible after filtering: 1
+2026-02-26 16:57:21,319 | INFO | Gradebook: August 2025 Exams Grade Book | Cohort Folder: Computing courses with new labs
+2026-02-26 16:57:21,319 | INFO | [1/1] Processing: AMS 103 Grades.xlsx
+2026-02-26 16:57:21,480 | WARNING | Skipping AMS 103 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-26 16:57:21,487 | WARNING | Skipped report written: /Users/researchanddevelopment4/Documents/unifying_gradebook/drive-download-20260224T130230Z-1-001/August 2025 Exams Grade book/skipped_workbooks.csv (1 files)

@@ -1,0 +1,339 @@
+2026-02-27 08:32:02,490 | INFO | Logging initialized | Log file: logs/gradebook_20260227_083202.log
+2026-02-27 08:32:02,491 | INFO | Starting consolidation
+2026-02-27 08:32:02,491 | INFO | Input directory: /Users/researchanddevelopment4/Documents/unifying_gradebook/drive-download-20260224T130230Z-1-001/September 2025 Deferred Exams Grade book/SEPTEMBER 2024 COHORT (MAY 2025 DE)
+2026-02-27 08:32:02,491 | INFO | All .xlsx found: 83 | Eligible after filtering: 83
+2026-02-27 08:32:02,491 | INFO | Gradebook: September 2025 Deferred Exam Grade Book | Cohort Folder: SEPTEMBER 2024 COHORT (MAY 2025 DE)
+2026-02-27 08:32:02,491 | INFO | [1/83] Processing: ACC 201 Grades.xlsx
+2026-02-27 08:32:02,571 | INFO | Using sheet: ACC 201
+2026-02-27 08:32:02,586 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:02,589 | INFO | Extracted rows: 54
+2026-02-27 08:32:02,589 | INFO | [2/83] Processing: ACC 203 Grades.xlsx
+2026-02-27 08:32:02,597 | INFO | Using sheet: ACC 203
+2026-02-27 08:32:02,605 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:02,606 | INFO | Extracted rows: 31
+2026-02-27 08:32:02,606 | INFO | [3/83] Processing: ACC 207 Grades.xlsx
+2026-02-27 08:32:02,613 | INFO | Using sheet: ACC 207
+2026-02-27 08:32:02,622 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:02,623 | INFO | Extracted rows: 32
+2026-02-27 08:32:02,623 | INFO | [4/83] Processing: ANA 201 Grades(1).xlsx
+2026-02-27 08:32:02,678 | INFO | Using sheet: ANA 201
+2026-02-27 08:32:02,735 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:02,737 | INFO | Extracted rows: 162
+2026-02-27 08:32:02,737 | INFO | [5/83] Processing: ANA 201 Grades.xlsx
+2026-02-27 08:32:02,785 | INFO | Using sheet: ANA 201
+2026-02-27 08:32:02,845 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:02,847 | INFO | Extracted rows: 207
+2026-02-27 08:32:02,847 | INFO | [6/83] Processing: ANA 203 Grades.xlsx
+2026-02-27 08:32:02,874 | INFO | Using sheet: ANA 203
+2026-02-27 08:32:02,908 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:02,910 | INFO | Extracted rows: 48
+2026-02-27 08:32:02,910 | INFO | [7/83] Processing: BCH 201 Grades.xlsx
+2026-02-27 08:32:02,954 | INFO | Using sheet: BCH 201
+2026-02-27 08:32:03,011 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,013 | INFO | Extracted rows: 207
+2026-02-27 08:32:03,013 | INFO | [8/83] Processing: BCH 203 Grades.xlsx
+2026-02-27 08:32:03,043 | INFO | Using sheet: BCH 203
+2026-02-27 08:32:03,076 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-27 08:32:03,078 | INFO | Extracted rows: 46
+2026-02-27 08:32:03,078 | INFO | [9/83] Processing: BUA 201 Grades.xlsx
+2026-02-27 08:32:03,107 | INFO | Using sheet: BUA 201
+2026-02-27 08:32:03,131 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,133 | INFO | Extracted rows: 141
+2026-02-27 08:32:03,133 | INFO | [10/83] Processing: BUA 203 Grades.xlsx
+2026-02-27 08:32:03,159 | INFO | Using sheet: BUA 203
+2026-02-27 08:32:03,189 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,191 | INFO | Extracted rows: 143
+2026-02-27 08:32:03,191 | INFO | [11/83] Processing: BUA 205 Grades.xlsx
+2026-02-27 08:32:03,219 | INFO | Using sheet: BUA 205
+2026-02-27 08:32:03,243 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,245 | INFO | Extracted rows: 141
+2026-02-27 08:32:03,245 | INFO | [12/83] Processing: CMS 201 Grades.xlsx
+2026-02-27 08:32:03,260 | INFO | Using sheet: CMS 201
+2026-02-27 08:32:03,277 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,279 | INFO | Extracted rows: 75
+2026-02-27 08:32:03,279 | INFO | [13/83] Processing: COS 201 Grades.xlsx
+2026-02-27 08:32:03,343 | INFO | Using sheet: COS 201
+2026-02-27 08:32:03,418 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-27 08:32:03,420 | INFO | Extracted rows: 389
+2026-02-27 08:32:03,420 | INFO | [14/83] Processing: COS 203 Grades.xlsx
+2026-02-27 08:32:03,477 | INFO | Using sheet: COS 203
+2026-02-27 08:32:03,537 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,539 | INFO | Extracted rows: 343
+2026-02-27 08:32:03,539 | INFO | [15/83] Processing: CSS 201 Grades.xlsx
+2026-02-27 08:32:03,546 | INFO | Using sheet: CSS 201
+2026-02-27 08:32:03,554 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,556 | INFO | Extracted rows: 48
+2026-02-27 08:32:03,556 | INFO | [16/83] Processing: CSS 203 Grades(1).xlsx
+2026-02-27 08:32:03,571 | INFO | Using sheet: CSS 203
+2026-02-27 08:32:03,579 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,581 | INFO | Extracted rows: 39
+2026-02-27 08:32:03,581 | INFO | [17/83] Processing: CSS 203 Grades.xlsx
+2026-02-27 08:32:03,587 | INFO | Using sheet: CSS 203
+2026-02-27 08:32:03,595 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,597 | INFO | Extracted rows: 48
+2026-02-27 08:32:03,597 | INFO | [18/83] Processing: CSS 205 Grades.xlsx
+2026-02-27 08:32:03,603 | INFO | Using sheet: CSS 205
+2026-02-27 08:32:03,611 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,613 | INFO | Extracted rows: 48
+2026-02-27 08:32:03,613 | INFO | [19/83] Processing: CSS 207 Grades.xlsx
+2026-02-27 08:32:03,620 | INFO | Using sheet: CSS 207
+2026-02-27 08:32:03,628 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,630 | INFO | Extracted rows: 48
+2026-02-27 08:32:03,630 | INFO | [20/83] Processing: CSS 209 Grades.xlsx
+2026-02-27 08:32:03,636 | INFO | Using sheet: CSS 209
+2026-02-27 08:32:03,645 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,646 | INFO | Extracted rows: 48
+2026-02-27 08:32:03,646 | INFO | [21/83] Processing: CYB 201 Grades.xlsx
+2026-02-27 08:32:03,672 | INFO | Using sheet: CYB 201
+2026-02-27 08:32:03,713 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,715 | INFO | Extracted rows: 285
+2026-02-27 08:32:03,715 | INFO | [22/83] Processing: CYB 203 Grades.xlsx
+2026-02-27 08:32:03,731 | INFO | Using sheet: CYB 203
+2026-02-27 08:32:03,751 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,753 | INFO | Extracted rows: 107
+2026-02-27 08:32:03,753 | INFO | [23/83] Processing: DTS 201 Grades.xlsx
+2026-02-27 08:32:03,769 | INFO | Using sheet: DTS 201
+2026-02-27 08:32:03,793 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-27 08:32:03,794 | INFO | Extracted rows: 36
+2026-02-27 08:32:03,795 | INFO | [24/83] Processing: DTS 211 Grades.xlsx
+2026-02-27 08:32:03,809 | INFO | Using sheet: DTS 211
+2026-02-27 08:32:03,826 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-27 08:32:03,827 | INFO | Extracted rows: 36
+2026-02-27 08:32:03,827 | INFO | [25/83] Processing: ECO 201 Grades(1).xlsx
+2026-02-27 08:32:03,834 | INFO | Using sheet: ECO 201
+2026-02-27 08:32:03,842 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-27 08:32:03,844 | INFO | Extracted rows: 19
+2026-02-27 08:32:03,844 | INFO | [26/83] Processing: ECO 201 Grades.xlsx
+2026-02-27 08:32:03,850 | INFO | Using sheet: ECO 201
+2026-02-27 08:32:03,858 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-27 08:32:03,859 | INFO | Extracted rows: 23
+2026-02-27 08:32:03,859 | INFO | [27/83] Processing: ECO 203 Grades(1).xlsx
+2026-02-27 08:32:03,865 | INFO | Using sheet: ECO 203
+2026-02-27 08:32:03,872 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,874 | INFO | Extracted rows: 19
+2026-02-27 08:32:03,874 | INFO | [28/83] Processing: ECO 203 Grades.xlsx
+2026-02-27 08:32:03,880 | INFO | Using sheet: ECO 203
+2026-02-27 08:32:03,894 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,896 | INFO | Extracted rows: 23
+2026-02-27 08:32:03,896 | INFO | [29/83] Processing: ECO 205 Grades(1).xlsx
+2026-02-27 08:32:03,907 | INFO | Using sheet: ECO 205
+2026-02-27 08:32:03,927 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,929 | INFO | Extracted rows: 19
+2026-02-27 08:32:03,929 | INFO | [30/83] Processing: ECO 205 Grades.xlsx
+2026-02-27 08:32:03,935 | INFO | Using sheet: ECO 205
+2026-02-27 08:32:03,946 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,948 | INFO | Extracted rows: 23
+2026-02-27 08:32:03,948 | INFO | [31/83] Processing: ECO 207 Grades(1).xlsx
+2026-02-27 08:32:03,953 | INFO | Using sheet: ECO 207
+2026-02-27 08:32:03,960 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,962 | INFO | Extracted rows: 18
+2026-02-27 08:32:03,962 | INFO | [32/83] Processing: ECO 207 Grades.xlsx
+2026-02-27 08:32:03,968 | INFO | Using sheet: ECO 207
+2026-02-27 08:32:03,975 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:03,977 | INFO | Extracted rows: 23
+2026-02-27 08:32:03,977 | INFO | [33/83] Processing: ENT 211 Grades.xlsx
+2026-02-27 08:32:04,119 | INFO | Using sheet: ENT 211
+2026-02-27 08:32:04,287 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:04,289 | INFO | Extracted rows: 999
+2026-02-27 08:32:04,289 | INFO | [34/83] Processing: ENT 223 Grades.xlsx
+2026-02-27 08:32:04,295 | INFO | Using sheet: ENT 223
+2026-02-27 08:32:04,302 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:04,304 | INFO | Extracted rows: 41
+2026-02-27 08:32:04,304 | INFO | [35/83] Processing: ENT 225 Grades.xlsx
+2026-02-27 08:32:04,312 | INFO | Using sheet: ENT 225
+2026-02-27 08:32:04,322 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-27 08:32:04,323 | INFO | Extracted rows: 41
+2026-02-27 08:32:04,324 | INFO | [36/83] Processing: ENT 227 Grades.xlsx
+2026-02-27 08:32:04,329 | INFO | Using sheet: ENT 227
+2026-02-27 08:32:04,336 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:04,338 | INFO | Extracted rows: 40
+2026-02-27 08:32:04,339 | INFO | [37/83] Processing: IFT 205 Grades.xlsx
+2026-02-27 08:32:04,348 | INFO | Using sheet: IFT 205
+2026-02-27 08:32:04,357 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:04,359 | INFO | Extracted rows: 8
+2026-02-27 08:32:04,359 | INFO | [38/83] Processing: IFT 211 Grades.xlsx
+2026-02-27 08:32:04,401 | INFO | Using sheet: IFT 211
+2026-02-27 08:32:04,440 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:04,442 | INFO | Extracted rows: 241
+2026-02-27 08:32:04,442 | INFO | [39/83] Processing: MCB 201 Grades.xlsx
+2026-02-27 08:32:04,463 | INFO | Using sheet: MCB 201
+2026-02-27 08:32:04,495 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:04,497 | INFO | Extracted rows: 159
+2026-02-27 08:32:04,497 | INFO | [40/83] Processing: MCM 201 Grades.xlsx
+2026-02-27 08:32:04,512 | INFO | Using sheet: MCM 201
+2026-02-27 08:32:04,530 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:04,532 | INFO | Extracted rows: 75
+2026-02-27 08:32:04,532 | INFO | [41/83] Processing: MCM 203 Grades.xlsx
+2026-02-27 08:32:04,547 | INFO | Using sheet: MCM 203
+2026-02-27 08:32:04,565 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:04,567 | INFO | Extracted rows: 74
+2026-02-27 08:32:04,568 | INFO | [42/83] Processing: MCM 205 Grades.xlsx
+2026-02-27 08:32:04,582 | INFO | Using sheet: MCM 205
+2026-02-27 08:32:04,606 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:04,608 | INFO | Extracted rows: 74
+2026-02-27 08:32:04,608 | INFO | [43/83] Processing: MCM 207 Grades.xlsx
+2026-02-27 08:32:04,622 | INFO | Using sheet: MCM 207
+2026-02-27 08:32:04,639 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:04,641 | INFO | Extracted rows: 74
+2026-02-27 08:32:04,641 | INFO | [44/83] Processing: MCM 209 Grades.xlsx
+2026-02-27 08:32:04,657 | INFO | Using sheet: MCM 209
+2026-02-27 08:32:04,675 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-27 08:32:04,677 | INFO | Extracted rows: 74
+2026-02-27 08:32:04,677 | INFO | [45/83] Processing: MCM 211 Grades.xlsx
+2026-02-27 08:32:04,700 | INFO | Using sheet: MCM 211
+2026-02-27 08:32:04,717 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:04,719 | INFO | Extracted rows: 74
+2026-02-27 08:32:04,719 | INFO | [46/83] Processing: MCM 213 Grades.xlsx
+2026-02-27 08:32:04,734 | INFO | Using sheet: MCM 213
+2026-02-27 08:32:04,751 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-27 08:32:04,753 | INFO | Extracted rows: 74
+2026-02-27 08:32:04,753 | INFO | [47/83] Processing: MCM 215 Grades.xlsx
+2026-02-27 08:32:04,769 | INFO | Using sheet: MCM 215
+2026-02-27 08:32:04,789 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:04,791 | INFO | Extracted rows: 74
+2026-02-27 08:32:04,791 | INFO | [48/83] Processing: MIVA-ACC 215 Grades.xlsx
+2026-02-27 08:32:04,805 | INFO | Using sheet: ACC 215
+2026-02-27 08:32:04,813 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:04,815 | INFO | Extracted rows: 32
+2026-02-27 08:32:04,815 | INFO | [49/83] Processing: MIVA-ACC 217 Grades.xlsx
+2026-02-27 08:32:04,822 | INFO | Using sheet: ACC 217
+2026-02-27 08:32:04,830 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:04,832 | INFO | Extracted rows: 31
+2026-02-27 08:32:04,832 | INFO | [50/83] Processing: MIVA-BUA 207 Grades(1).xlsx
+2026-02-27 08:32:04,852 | INFO | Using sheet: BUA 207
+2026-02-27 08:32:04,879 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:04,881 | INFO | Extracted rows: 121
+2026-02-27 08:32:04,881 | INFO | [51/83] Processing: MIVA-BUA 207 Grades.xlsx
+2026-02-27 08:32:04,902 | INFO | Using sheet: BUA 207
+2026-02-27 08:32:04,934 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:04,936 | INFO | Extracted rows: 142
+2026-02-27 08:32:04,936 | INFO | [52/83] Processing: MIVA-BUA 209 Grades(1).xlsx
+2026-02-27 08:32:04,956 | INFO | Using sheet: BUA 209
+2026-02-27 08:32:04,980 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:04,982 | INFO | Extracted rows: 121
+2026-02-27 08:32:04,982 | INFO | [53/83] Processing: MIVA-BUA 209 Grades.xlsx
+2026-02-27 08:32:05,003 | INFO | Using sheet: BUA 209
+2026-02-27 08:32:05,035 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:05,037 | INFO | Extracted rows: 142
+2026-02-27 08:32:05,037 | INFO | [54/83] Processing: MIVA-CSS 211 Grades.xlsx
+2026-02-27 08:32:05,043 | INFO | Using sheet: CSS 211
+2026-02-27 08:32:05,051 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:05,053 | INFO | Extracted rows: 48
+2026-02-27 08:32:05,053 | INFO | [55/83] Processing: MIVA-CYB 207 Grades.xlsx
+2026-02-27 08:32:05,071 | INFO | Using sheet: CYB 207
+2026-02-27 08:32:05,089 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:05,091 | INFO | Extracted rows: 13
+2026-02-27 08:32:05,091 | INFO | [56/83] Processing: MIVA-ECO 209 Grades(1).xlsx
+2026-02-27 08:32:05,098 | INFO | Using sheet: ECO 209
+2026-02-27 08:32:05,106 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:05,108 | INFO | Extracted rows: 19
+2026-02-27 08:32:05,108 | INFO | [57/83] Processing: MIVA-ECO 209 Grades.xlsx
+2026-02-27 08:32:05,116 | INFO | Using sheet: ECO 209
+2026-02-27 08:32:05,132 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:05,134 | INFO | Extracted rows: 23
+2026-02-27 08:32:05,134 | INFO | [58/83] Processing: MIVA-ENT 201 Grades.xlsx
+2026-02-27 08:32:05,140 | INFO | Using sheet: ENT 201
+2026-02-27 08:32:05,147 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:05,149 | INFO | Extracted rows: 41
+2026-02-27 08:32:05,149 | INFO | [59/83] Processing: MIVA-ENT 203 Grades.xlsx
+2026-02-27 08:32:05,157 | INFO | Using sheet: ENT 203
+2026-02-27 08:32:05,167 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:05,169 | INFO | Extracted rows: 41
+2026-02-27 08:32:05,169 | INFO | [60/83] Processing: MIVA-ENT 229 Grades.xlsx
+2026-02-27 08:32:05,174 | INFO | Using sheet: ENT 229
+2026-02-27 08:32:05,181 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:05,183 | INFO | Extracted rows: 41
+2026-02-27 08:32:05,183 | INFO | [61/83] Processing: MIVA-IFT 201 Grades.xlsx
+2026-02-27 08:32:05,193 | INFO | Using sheet: IFT 201
+2026-02-27 08:32:05,202 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:05,204 | INFO | Extracted rows: 8
+2026-02-27 08:32:05,204 | INFO | [62/83] Processing: MIVA-NSC 317 Grades.xlsx
+2026-02-27 08:32:05,212 | INFO | Using sheet: NSC 317
+2026-02-27 08:32:05,223 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:05,226 | INFO | Extracted rows: 66
+2026-02-27 08:32:05,226 | INFO | [63/83] Processing: MIVA-PAD211 Grades.xlsx
+2026-02-27 08:32:05,234 | INFO | Using sheet: PAD 211
+2026-02-27 08:32:05,253 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:05,255 | INFO | Extracted rows: 43
+2026-02-27 08:32:05,255 | INFO | [64/83] Processing: MIVA-SEN 203 Grades.xlsx
+2026-02-27 08:32:05,273 | INFO | Using sheet: SEN 203
+2026-02-27 08:32:05,294 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:05,297 | INFO | Extracted rows: 113
+2026-02-27 08:32:05,297 | INFO | [65/83] Processing: MTH 201 Grades(1).xlsx
+2026-02-27 08:32:05,364 | INFO | Using sheet: MTH 201
+2026-02-27 08:32:05,430 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:05,432 | INFO | Extracted rows: 274
+2026-02-27 08:32:05,432 | INFO | [66/83] Processing: MTH 201 Grades.xlsx
+2026-02-27 08:32:05,499 | INFO | Using sheet: MTH 201
+2026-02-27 08:32:05,576 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:05,578 | INFO | Extracted rows: 360
+2026-02-27 08:32:05,578 | INFO | [67/83] Processing: MTH 203 Grades.xlsx
+2026-02-27 08:32:05,593 | INFO | Using sheet: MTH 203
+2026-02-27 08:32:05,611 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-27 08:32:05,613 | INFO | Extracted rows: 36
+2026-02-27 08:32:05,613 | INFO | [68/83] Processing: MTH 205 Grades.xlsx
+2026-02-27 08:32:05,638 | INFO | Using sheet: MTH 205
+2026-02-27 08:32:05,676 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-27 08:32:05,678 | INFO | Extracted rows: 110
+2026-02-27 08:32:05,678 | INFO | [69/83] Processing: MTH 209 Grades(1).xlsx
+2026-02-27 08:32:05,694 | INFO | Using sheet: MTH 209
+2026-02-27 08:32:05,712 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:05,714 | INFO | Extracted rows: 27
+2026-02-27 08:32:05,714 | INFO | [70/83] Processing: MTH 209 Grades.xlsx
+2026-02-27 08:32:05,731 | INFO | Using sheet: MTH 209
+2026-02-27 08:32:05,748 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-27 08:32:05,749 | INFO | Extracted rows: 37
+2026-02-27 08:32:05,750 | INFO | [71/83] Processing: NSC 201 Grades.xlsx
+2026-02-27 08:32:05,790 | INFO | Using sheet: NSC 201
+2026-02-27 08:32:05,825 | INFO | Detected columns — Identity: 6 | CA cols: 4 | Examination idx: 10 | Final Score idx: 11
+2026-02-27 08:32:05,826 | INFO | Extracted rows: 48
+2026-02-27 08:32:05,827 | INFO | [72/83] Processing: NSC 203 Grades.xlsx
+2026-02-27 08:32:05,877 | INFO | Using sheet: NSC 203
+2026-02-27 08:32:05,928 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:05,930 | INFO | Extracted rows: 211
+2026-02-27 08:32:05,930 | INFO | [73/83] Processing: PAD 201 Grades.xlsx
+2026-02-27 08:32:05,953 | INFO | Using sheet: PAD 201
+2026-02-27 08:32:05,971 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:05,974 | INFO | Extracted rows: 55
+2026-02-27 08:32:05,974 | INFO | [74/83] Processing: PAD 203 Grades.xlsx
+2026-02-27 08:32:05,990 | INFO | Using sheet: PAD 203
+2026-02-27 08:32:06,007 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:06,009 | INFO | Extracted rows: 55
+2026-02-27 08:32:06,009 | INFO | [75/83] Processing: PAD 205 Grades.xlsx
+2026-02-27 08:32:06,023 | INFO | Using sheet: PAD 205
+2026-02-27 08:32:06,039 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:06,041 | INFO | Extracted rows: 54
+2026-02-27 08:32:06,041 | INFO | [76/83] Processing: PAD 207 Grades.xlsx
+2026-02-27 08:32:06,069 | INFO | Using sheet: PAD 207
+2026-02-27 08:32:06,090 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-27 08:32:06,092 | INFO | Extracted rows: 56
+2026-02-27 08:32:06,092 | INFO | [77/83] Processing: PAD 209 Grades.xlsx
+2026-02-27 08:32:06,098 | INFO | Using sheet: PAD 209
+2026-02-27 08:32:06,104 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:06,106 | INFO | Extracted rows: 26
+2026-02-27 08:32:06,106 | INFO | [78/83] Processing: PAD 213 Grades.xlsx
+2026-02-27 08:32:06,125 | INFO | Using sheet: PAD 213
+2026-02-27 08:32:06,147 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:06,149 | INFO | Extracted rows: 55
+2026-02-27 08:32:06,149 | INFO | [79/83] Processing: PHS 203 Grades(1).xlsx
+2026-02-27 08:32:06,187 | INFO | Using sheet: PHS 203
+2026-02-27 08:32:06,223 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:06,225 | INFO | Extracted rows: 178
+2026-02-27 08:32:06,225 | INFO | [80/83] Processing: PHS 203 Grades.xlsx
+2026-02-27 08:32:06,263 | INFO | Using sheet: PHS 203
+2026-02-27 08:32:06,300 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:06,302 | INFO | Extracted rows: 179
+2026-02-27 08:32:06,302 | INFO | [81/83] Processing: PHS 205 Grades.xlsx
+2026-02-27 08:32:06,329 | INFO | Using sheet: PHS 205
+2026-02-27 08:32:06,367 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:06,369 | INFO | Extracted rows: 158
+2026-02-27 08:32:06,369 | INFO | [82/83] Processing: PIO 201 Grades.xlsx
+2026-02-27 08:32:06,413 | INFO | Using sheet: PIO 201
+2026-02-27 08:32:06,470 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-27 08:32:06,472 | INFO | Extracted rows: 208
+2026-02-27 08:32:06,472 | INFO | [83/83] Processing: SEN 201 Grades.xlsx
+2026-02-27 08:32:06,515 | INFO | Using sheet: SEN 201
+2026-02-27 08:32:06,572 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-27 08:32:06,574 | INFO | Extracted rows: 321
+2026-02-27 08:32:06,574 | INFO | No workbooks were skipped.
+2026-02-27 08:32:06,598 | INFO | ✅ Consolidation complete. Output rows: 8544 | Output: /Users/researchanddevelopment4/Documents/unifying_gradebook/drive-download-20260224T130230Z-1-001/September 2025 Deferred Exams Grade book/SEPTEMBER 2024 COHORT (MAY 2025 DE)/consolidated_gradebook.csv

@@ -1,0 +1,197 @@
+2026-02-26 18:55:46,356 | INFO | Logging initialized | Log file: logs/gradebook_20260226_185546.log
+2026-02-26 18:55:46,356 | INFO | Starting consolidation
+2026-02-26 18:55:46,356 | INFO | Input directory: /Users/researchanddevelopment4/Documents/unifying_gradebook/drive-download-20260224T130230Z-1-001/August 2025 Exams Grade book/SEPTEMBER 2023 COHORT (MAY 2024 DE)
+2026-02-26 18:55:46,356 | INFO | All .xlsx found: 48 | Eligible after filtering: 48
+2026-02-26 18:55:46,356 | INFO | Gradebook: August 2025 Exams Grade book | Cohort Folder: SEPTEMBER 2023 COHORT (MAY 2024 DE)
+2026-02-26 18:55:46,356 | INFO | [1/48] Processing: ACC 302 Financial Reporting Grades.xlsx
+2026-02-26 18:55:46,451 | INFO | Using sheet: ACC 302
+2026-02-26 18:55:46,463 | INFO | Detected columns — Identity: 6 | CA cols: 1 | Examination idx: 7 | Final Score idx: 8
+2026-02-26 18:55:46,466 | INFO | Extracted rows: 13
+2026-02-26 18:55:46,466 | INFO | [2/48] Processing: ACC 306 Grades.xlsx
+2026-02-26 18:55:46,470 | INFO | Using sheet: ACC 306
+2026-02-26 18:55:46,476 | INFO | Detected columns — Identity: 6 | CA cols: 1 | Examination idx: 7 | Final Score idx: 8
+2026-02-26 18:55:46,478 | INFO | Extracted rows: 15
+2026-02-26 18:55:46,478 | INFO | [3/48] Processing: ACC 306 Taxation II Grades.xlsx
+2026-02-26 18:55:46,486 | INFO | Using sheet: ACC 306
+2026-02-26 18:55:46,495 | INFO | Detected columns — Identity: 6 | CA cols: 1 | Examination idx: 7 | Final Score idx: 8
+2026-02-26 18:55:46,497 | INFO | Extracted rows: 15
+2026-02-26 18:55:46,497 | INFO | [4/48] Processing: ACC 308 Grades Emeka Ogbuju.xlsx
+2026-02-26 18:55:46,509 | INFO | Using sheet: ACC 308
+2026-02-26 18:55:46,518 | INFO | Detected columns — Identity: 6 | CA cols: 1 | Examination idx: 7 | Final Score idx: 8
+2026-02-26 18:55:46,520 | INFO | Extracted rows: 9
+2026-02-26 18:55:46,520 | INFO | [5/48] Processing: ACC 312 Research Methods Grades.xlsx
+2026-02-26 18:55:46,528 | INFO | Using sheet: ACC 312
+2026-02-26 18:55:46,544 | INFO | Detected columns — Identity: 6 | CA cols: 1 | Examination idx: 7 | Final Score idx: 8
+2026-02-26 18:55:46,546 | INFO | Extracted rows: 11
+2026-02-26 18:55:46,546 | INFO | [6/48] Processing: ACC 316 Grades.xlsx
+2026-02-26 18:55:46,556 | INFO | Using sheet: ACC 316
+2026-02-26 18:55:46,565 | INFO | Detected columns — Identity: 6 | CA cols: 1 | Examination idx: 7 | Final Score idx: 8
+2026-02-26 18:55:46,567 | INFO | Extracted rows: 3
+2026-02-26 18:55:46,567 | INFO | [7/48] Processing: BUA 302 Grades.xlsx
+2026-02-26 18:55:46,582 | INFO | Using sheet: BUA 302
+2026-02-26 18:55:46,599 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:46,601 | INFO | Extracted rows: 69
+2026-02-26 18:55:46,601 | INFO | [8/48] Processing: BUA 304 Grades.xlsx
+2026-02-26 18:55:46,615 | INFO | Using sheet: BUA 304
+2026-02-26 18:55:46,631 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:46,633 | INFO | Extracted rows: 70
+2026-02-26 18:55:46,633 | INFO | [9/48] Processing: BUA 310 Grades.xlsx
+2026-02-26 18:55:46,655 | INFO | Using sheet: BUA 310
+2026-02-26 18:55:46,671 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:46,673 | INFO | Extracted rows: 72
+2026-02-26 18:55:46,673 | INFO | [10/48] Processing: BUA 312 Grades.xlsx
+2026-02-26 18:55:46,687 | INFO | Using sheet: BUA 312
+2026-02-26 18:55:46,702 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-26 18:55:46,704 | INFO | Extracted rows: 26
+2026-02-26 18:55:46,704 | INFO | [11/48] Processing: CSC 306 Grades.xlsx
+2026-02-26 18:55:46,712 | INFO | Using sheet: CSC 306
+2026-02-26 18:55:46,722 | INFO | Detected columns — Identity: 6 | CA cols: 4 | Examination idx: 10 | Final Score idx: 11
+2026-02-26 18:55:46,724 | INFO | Extracted rows: 53
+2026-02-26 18:55:46,724 | INFO | [12/48] Processing: CSC 308 Grades.xlsx
+2026-02-26 18:55:46,751 | INFO | Using sheet: CSC 308
+2026-02-26 18:55:46,775 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-26 18:55:46,777 | INFO | Extracted rows: 180
+2026-02-26 18:55:46,777 | INFO | [13/48] Processing: CSC 308 Operating Systems Grades (2).xlsx
+2026-02-26 18:55:46,793 | WARNING | Skipping CSC 308 Operating Systems Grades (2).xlsx — No usable sheet found
+2026-02-26 18:55:46,793 | INFO | [14/48] Processing: CSC 310 Grades.xlsx
+2026-02-26 18:55:46,797 | INFO | Using sheet: CSC 310
+2026-02-26 18:55:46,803 | INFO | Detected columns — Identity: 6 | CA cols: 4 | Examination idx: 10 | Final Score idx: 11
+2026-02-26 18:55:46,805 | INFO | Extracted rows: 10
+2026-02-26 18:55:46,805 | INFO | [15/48] Processing: CSC 322 Grades.xlsx
+2026-02-26 18:55:46,813 | INFO | Using sheet: CSC 322
+2026-02-26 18:55:46,823 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:46,825 | INFO | Extracted rows: 55
+2026-02-26 18:55:46,825 | INFO | [16/48] Processing: CYB 302 Biometrics Security Grades.xlsx
+2026-02-26 18:55:46,835 | INFO | Using sheet: CYB 302
+2026-02-26 18:55:46,848 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:46,850 | INFO | Extracted rows: 57
+2026-02-26 18:55:46,850 | INFO | [17/48] Processing: CYB 304 Grades.xlsx
+2026-02-26 18:55:46,868 | INFO | Using sheet: CYB 304
+2026-02-26 18:55:46,880 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:46,882 | INFO | Extracted rows: 27
+2026-02-26 18:55:46,882 | INFO | [18/48] Processing: CYB 306 Grades - Software Defined Networking (1).xlsx
+2026-02-26 18:55:46,895 | INFO | Using sheet: CYB 306
+2026-02-26 18:55:46,908 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:46,910 | INFO | Extracted rows: 20
+2026-02-26 18:55:46,910 | INFO | [19/48] Processing: CYB 308 Grades Network Perimeter Security.xlsx
+2026-02-26 18:55:46,925 | INFO | Using sheet: CYB 308
+2026-02-26 18:55:46,942 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:46,943 | INFO | Extracted rows: 21
+2026-02-26 18:55:46,943 | INFO | [20/48] Processing: CYB 322 Grades.xlsx
+2026-02-26 18:55:46,958 | INFO | Using sheet: CYB 322
+2026-02-26 18:55:46,982 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:46,984 | INFO | Extracted rows: 55
+2026-02-26 18:55:46,984 | INFO | [21/48] Processing: DTS 302 Grades.xlsx
+2026-02-26 18:55:46,990 | INFO | Using sheet: DTS 302
+2026-02-26 18:55:46,997 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-26 18:55:46,998 | INFO | Extracted rows: 26
+2026-02-26 18:55:46,999 | INFO | [22/48] Processing: DTS 304 Grades.xlsx
+2026-02-26 18:55:47,013 | INFO | Using sheet: DTS 304
+2026-02-26 18:55:47,034 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-26 18:55:47,036 | INFO | Extracted rows: 156
+2026-02-26 18:55:47,036 | INFO | [23/48] Processing: DTS 308 Grades.xlsx
+2026-02-26 18:55:47,041 | INFO | Using sheet: DTS 308
+2026-02-26 18:55:47,047 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:47,049 | INFO | Extracted rows: 24
+2026-02-26 18:55:47,049 | INFO | [24/48] Processing: DTS 316 Grades.xlsx
+2026-02-26 18:55:47,055 | INFO | Using sheet: DTS 316
+2026-02-26 18:55:47,063 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:47,065 | INFO | Extracted rows: 18
+2026-02-26 18:55:47,065 | INFO | [25/48] Processing: DTS 322 Grades.xlsx
+2026-02-26 18:55:47,070 | INFO | Using sheet: DTS 322
+2026-02-26 18:55:47,077 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:47,079 | INFO | Extracted rows: 26
+2026-02-26 18:55:47,079 | INFO | [26/48] Processing: ECO 302 Grades.xlsx
+2026-02-26 18:55:47,091 | INFO | Using sheet: ECO 302
+2026-02-26 18:55:47,096 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:47,098 | INFO | Extracted rows: 19
+2026-02-26 18:55:47,098 | INFO | [27/48] Processing: ECO 304 Grades.xlsx
+2026-02-26 18:55:47,103 | INFO | Using sheet: ECO 304
+2026-02-26 18:55:47,108 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:47,110 | INFO | Extracted rows: 18
+2026-02-26 18:55:47,110 | INFO | [28/48] Processing: ECO 306 Grades.xlsx
+2026-02-26 18:55:47,117 | INFO | Using sheet: ECO 306
+2026-02-26 18:55:47,124 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:47,126 | INFO | Extracted rows: 18
+2026-02-26 18:55:47,126 | INFO | [29/48] Processing: ECO 310 Grades.xlsx
+2026-02-26 18:55:47,133 | INFO | Using sheet: ECO 310
+2026-02-26 18:55:47,140 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-26 18:55:47,142 | INFO | Extracted rows: 17
+2026-02-26 18:55:47,142 | INFO | [30/48] Processing: ENT 312 Grades.xlsx
+2026-02-26 18:55:47,184 | INFO | Using sheet: ENT 312
+2026-02-26 18:55:47,240 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:47,242 | INFO | Extracted rows: 262
+2026-02-26 18:55:47,242 | INFO | [31/48] Processing: GST 312 Grades.xlsx
+2026-02-26 18:55:47,270 | INFO | Using sheet: GST 312
+2026-02-26 18:55:47,314 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:47,316 | INFO | Extracted rows: 324
+2026-02-26 18:55:47,316 | INFO | [32/48] Processing: IFT 310 Grades.xlsx
+2026-02-26 18:55:47,325 | INFO | Using sheet: IFT 310
+2026-02-26 18:55:47,336 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-26 18:55:47,338 | INFO | Extracted rows: 65
+2026-02-26 18:55:47,338 | INFO | [33/48] Processing: MIVA BUA 314 Grades.xlsx
+2026-02-26 18:55:47,353 | INFO | Using sheet: BUA 314
+2026-02-26 18:55:47,370 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-26 18:55:47,372 | INFO | Extracted rows: 68
+2026-02-26 18:55:47,372 | INFO | [34/48] Processing: MIVA PAD 304 Grades.xlsx
+2026-02-26 18:55:47,380 | INFO | Using sheet: PAD 304
+2026-02-26 18:55:47,396 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-26 18:55:47,398 | INFO | Extracted rows: 25
+2026-02-26 18:55:47,398 | INFO | [35/48] Processing: MIVA-ACC 318 Grades.xlsx
+2026-02-26 18:55:47,403 | INFO | Using sheet: ACC 318
+2026-02-26 18:55:47,411 | INFO | Detected columns — Identity: 6 | CA cols: 1 | Examination idx: 7 | Final Score idx: 8
+2026-02-26 18:55:47,413 | INFO | Extracted rows: 9
+2026-02-26 18:55:47,413 | INFO | [36/48] Processing: MIVA-CSC 312_  IFT 302 _   SEN 311 Grades.xlsx
+2026-02-26 18:55:47,428 | INFO | Using sheet: IFT 302
+2026-02-26 18:55:47,449 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-26 18:55:47,451 | INFO | Extracted rows: 176
+2026-02-26 18:55:47,451 | INFO | [37/48] Processing: MIVA-DTS 310 Grades.xlsx
+2026-02-26 18:55:47,456 | INFO | Using sheet: DTS 310
+2026-02-26 18:55:47,463 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:47,464 | INFO | Extracted rows: 24
+2026-02-26 18:55:47,464 | INFO | [38/48] Processing: MIVA-ECO 308 Grades.xlsx
+2026-02-26 18:55:47,475 | INFO | Using sheet: ECO 308
+2026-02-26 18:55:47,487 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:47,489 | INFO | Extracted rows: 17
+2026-02-26 18:55:47,489 | INFO | [39/48] Processing: PAD 302 Grades.xlsx
+2026-02-26 18:55:47,494 | INFO | Using sheet: PAD 302
+2026-02-26 18:55:47,509 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:47,511 | INFO | Extracted rows: 27
+2026-02-26 18:55:47,511 | INFO | [40/48] Processing: PAD 306 Grades.xlsx
+2026-02-26 18:55:47,518 | INFO | Using sheet: PAD 306
+2026-02-26 18:55:47,527 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:47,529 | INFO | Extracted rows: 22
+2026-02-26 18:55:47,529 | INFO | [41/48] Processing: PAD 308 Grades.xlsx
+2026-02-26 18:55:47,535 | INFO | Using sheet: PAD 308
+2026-02-26 18:55:47,542 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:47,544 | INFO | Extracted rows: 33
+2026-02-26 18:55:47,544 | INFO | [42/48] Processing: PAD 310 Grades.xlsx
+2026-02-26 18:55:47,550 | INFO | Using sheet: PAD 310
+2026-02-26 18:55:47,557 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-26 18:55:47,559 | INFO | Extracted rows: 28
+2026-02-26 18:55:47,559 | INFO | [43/48] Processing: PAD 312 Grades.xlsx
+2026-02-26 18:55:47,565 | INFO | Using sheet: PAD 312
+2026-02-26 18:55:47,573 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:47,575 | INFO | Extracted rows: 31
+2026-02-26 18:55:47,575 | INFO | [44/48] Processing: PHA 302 Grades.xlsx
+2026-02-26 18:55:47,582 | INFO | Using sheet: PHA 302
+2026-02-26 18:55:47,590 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:47,592 | INFO | Extracted rows: 36
+2026-02-26 18:55:47,592 | INFO | [45/48] Processing: SEN 304 Grades.xlsx
+2026-02-26 18:55:47,600 | INFO | Using sheet: SEN 304
+2026-02-26 18:55:47,612 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-26 18:55:47,614 | INFO | Extracted rows: 72
+2026-02-26 18:55:47,614 | INFO | [46/48] Processing: SEN 306 Grades.xlsx
+2026-02-26 18:55:47,631 | INFO | Using sheet: SEN 306
+2026-02-26 18:55:47,643 | INFO | Detected columns — Identity: 6 | CA cols: 3 | Examination idx: 9 | Final Score idx: 10
+2026-02-26 18:55:47,644 | INFO | Extracted rows: 68
+2026-02-26 18:55:47,644 | INFO | [47/48] Processing: SEN 322 Grades.xlsx
+2026-02-26 18:55:47,654 | INFO | Using sheet: SEN 322
+2026-02-26 18:55:47,665 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:47,667 | INFO | Extracted rows: 65
+2026-02-26 18:55:47,667 | INFO | [48/48] Processing: SSC 302 Grades.xlsx
+2026-02-26 18:55:47,674 | INFO | Using sheet: SSC 302
+2026-02-26 18:55:47,682 | INFO | Detected columns — Identity: 6 | CA cols: 2 | Examination idx: 8 | Final Score idx: 9
+2026-02-26 18:55:47,684 | INFO | Extracted rows: 19
+2026-02-26 18:55:47,687 | WARNING | Skipped report written: /Users/researchanddevelopment4/Documents/unifying_gradebook/drive-download-20260224T130230Z-1-001/August 2025 Exams Grade book/SEPTEMBER 2023 COHORT (MAY 2024 DE)/skipped_workbooks.csv (1 files)
+2026-02-26 18:55:47,694 | INFO | ✅ Consolidation complete. Output rows: 2474 | Output: /Users/researchanddevelopment4/Documents/unifying_gradebook/drive-download-20260224T130230Z-1-001/August 2025 Exams Grade book/SEPTEMBER 2023 COHORT (MAY 2024 DE)/consolidated_gradebook.csv

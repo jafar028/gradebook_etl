@@ -1,0 +1,227 @@
+2026-02-26 18:21:57,510 | INFO | Logging initialized | Log file: logs/gradebook_20260226_182157.log
+2026-02-26 18:21:57,510 | INFO | Starting consolidation
+2026-02-26 18:21:57,510 | INFO | Input directory: /Users/researchanddevelopment4/Documents/unifying_gradebook/drive-download-20260224T130230Z-1-001/August 2025 Exams Grade book/JANUARY 2024 COHORT (SEPTEMBER 2024 DE)
+2026-02-26 18:21:57,510 | INFO | All .xlsx found: 74 | Eligible after filtering: 74
+2026-02-26 18:21:57,510 | INFO | Gradebook: August 2025 Exams Grade Book | Cohort Folder: JANUARY 2024 COHORT (SEPTEMBER 2024 DE)
+2026-02-26 18:21:57,510 | INFO | [1/74] Processing: ACC 301 Financial Reporting Grades.xlsx
+2026-02-26 18:21:57,595 | INFO | Using sheet: ACC 301
+2026-02-26 18:21:57,621 | INFO | Extracted rows: 43 | CA cols used: 2
+2026-02-26 18:21:57,622 | INFO | [2/74] Processing: ACC 303 Management Accounting Grades.xlsx
+2026-02-26 18:21:57,631 | INFO | Using sheet: ACC 303
+2026-02-26 18:21:57,643 | INFO | Extracted rows: 42 | CA cols used: 2
+2026-02-26 18:21:57,643 | INFO | [3/74] Processing: ACC 305 Taxation I Grades.xlsx
+2026-02-26 18:21:57,653 | INFO | Using sheet: ACC 305
+2026-02-26 18:21:57,672 | INFO | Extracted rows: 43 | CA cols used: 2
+2026-02-26 18:21:57,672 | INFO | [4/74] Processing: ACC 307 Auditing Grades.xlsx
+2026-02-26 18:21:57,685 | INFO | Using sheet: ACC 307
+2026-02-26 18:21:57,701 | INFO | Extracted rows: 43 | CA cols used: 2
+2026-02-26 18:21:57,701 | INFO | [5/74] Processing: ACC 311 Grades.xlsx
+2026-02-26 18:21:57,716 | INFO | Using sheet: ACC 311
+2026-02-26 18:21:57,735 | INFO | Extracted rows: 44 | CA cols used: 2
+2026-02-26 18:21:57,735 | INFO | [6/74] Processing: BUA 303 Grades.xlsx
+2026-02-26 18:21:57,747 | INFO | Using sheet: BUA 303
+2026-02-26 18:21:57,766 | INFO | Extracted rows: 164 | CA cols used: 3
+2026-02-26 18:21:57,766 | INFO | [7/74] Processing: BUA 305 Grades.xlsx
+2026-02-26 18:21:57,787 | INFO | Using sheet: BUA 305
+2026-02-26 18:21:57,807 | INFO | Extracted rows: 167 | CA cols used: 3
+2026-02-26 18:21:57,807 | INFO | [8/74] Processing: BUA 313 Grades.xlsx
+2026-02-26 18:21:57,819 | INFO | Using sheet: BUA 313
+2026-02-26 18:21:57,838 | INFO | Extracted rows: 166 | CA cols used: 3
+2026-02-26 18:21:57,838 | INFO | [9/74] Processing: BUA 319 Grades.xlsx
+2026-02-26 18:21:57,850 | INFO | Using sheet: BUA 319
+2026-02-26 18:21:57,869 | INFO | Extracted rows: 150 | CA cols used: 3
+2026-02-26 18:21:57,869 | INFO | [10/74] Processing: BUA 321 Grades.xlsx
+2026-02-26 18:21:57,890 | INFO | Using sheet: BUA 321
+2026-02-26 18:21:57,910 | INFO | Extracted rows: 166 | CA cols used: 4
+2026-02-26 18:21:57,910 | INFO | [11/74] Processing: BUA 323 Grades.xlsx
+2026-02-26 18:21:57,922 | INFO | Using sheet: BUA 323
+2026-02-26 18:21:57,941 | INFO | Extracted rows: 163 | CA cols used: 3
+2026-02-26 18:21:57,941 | INFO | [12/74] Processing: CSC 301 DTS 301 Grades.xlsx
+2026-02-26 18:21:57,988 | WARNING | Skipping CSC 301 DTS 301 Grades.xlsx — No usable sheet found (need NEW, '(' sheet, or 2-sheet special-case excluding Grades)
+2026-02-26 18:21:57,989 | INFO | [13/74] Processing: CSC 301MIVA-DTS 301 Grades.xlsx
+2026-02-26 18:21:58,029 | WARNING | Skipping CSC 301MIVA-DTS 301 Grades.xlsx — No usable sheet found (need NEW, '(' sheet, or 2-sheet special-case excluding Grades)
+2026-02-26 18:21:58,029 | INFO | [14/74] Processing: CSC 309 Grades.xlsx
+2026-02-26 18:21:58,048 | INFO | Using sheet: CSC 309
+2026-02-26 18:21:58,086 | INFO | Extracted rows: 260 | CA cols used: 4
+2026-02-26 18:21:58,086 | INFO | [15/74] Processing: CYB 301 Grades.xlsx
+2026-02-26 18:21:58,097 | INFO | Using sheet: CYB 301
+2026-02-26 18:21:58,116 | INFO | Extracted rows: 144 | CA cols used: 5
+2026-02-26 18:21:58,116 | INFO | [16/74] Processing: CYB 303 Grades.xlsx
+2026-02-26 18:21:58,129 | INFO | Using sheet: CYB 303
+2026-02-26 18:21:58,147 | INFO | Extracted rows: 109 | CA cols used: 4
+2026-02-26 18:21:58,148 | INFO | [17/74] Processing: CYB 305 Grades.xlsx
+2026-02-26 18:21:58,163 | INFO | Using sheet: CYB 305
+2026-02-26 18:21:58,191 | INFO | Extracted rows: 112 | CA cols used: 3
+2026-02-26 18:21:58,191 | INFO | [18/74] Processing: CYB 307 Grades.xlsx
+2026-02-26 18:21:58,200 | INFO | Using sheet: CYB 307
+2026-02-26 18:21:58,212 | INFO | Extracted rows: 69 | CA cols used: 5
+2026-02-26 18:21:58,212 | INFO | [19/74] Processing: CYB 309 Grades.xlsx
+2026-02-26 18:21:58,221 | INFO | Using sheet: CYB 309
+2026-02-26 18:21:58,235 | INFO | Extracted rows: 93 | CA cols used: 3
+2026-02-26 18:21:58,235 | INFO | [20/74] Processing: ECO 301 Grades(1).xlsx
+2026-02-26 18:21:58,242 | INFO | Using sheet: ECO 301
+2026-02-26 18:21:58,253 | INFO | Extracted rows: 39 | CA cols used: 3
+2026-02-26 18:21:58,253 | INFO | [21/74] Processing: ECO 301 Grades.xlsx
+2026-02-26 18:21:58,260 | INFO | Using sheet: ECO 301
+2026-02-26 18:21:58,270 | INFO | Extracted rows: 36 | CA cols used: 3
+2026-02-26 18:21:58,270 | INFO | [22/74] Processing: ECO 303 Grades(1).xlsx
+2026-02-26 18:21:58,277 | INFO | Using sheet: ECO 303
+2026-02-26 18:21:58,294 | INFO | Extracted rows: 26 | CA cols used: 3
+2026-02-26 18:21:58,294 | INFO | [23/74] Processing: ECO 303 Grades.xlsx
+2026-02-26 18:21:58,302 | INFO | Using sheet: ECO 303
+2026-02-26 18:21:58,312 | INFO | Extracted rows: 43 | CA cols used: 3
+2026-02-26 18:21:58,312 | INFO | [24/74] Processing: ECO 305 Grades.xlsx
+2026-02-26 18:21:58,320 | INFO | Using sheet: ECO 305
+2026-02-26 18:21:58,330 | INFO | Extracted rows: 44 | CA cols used: 3
+2026-02-26 18:21:58,330 | INFO | [25/74] Processing: ECO 307 Grades.xlsx
+2026-02-26 18:21:58,338 | INFO | Using sheet: ECO 307
+2026-02-26 18:21:58,349 | INFO | Extracted rows: 42 | CA cols used: 3
+2026-02-26 18:21:58,349 | INFO | [26/74] Processing: ICT 305 Grades.xlsx
+2026-02-26 18:21:58,379 | INFO | Using sheet: ICT 305
+2026-02-26 18:21:58,426 | INFO | Extracted rows: 246 | CA cols used: 4
+2026-02-26 18:21:58,426 | INFO | [27/74] Processing: MIVA BUA 307 Grades.xlsx
+2026-02-26 18:21:58,440 | INFO | Using sheet: BUA 307
+2026-02-26 18:21:58,459 | INFO | Extracted rows: 161 | CA cols used: 3
+2026-02-26 18:21:58,459 | INFO | [28/74] Processing: MIVA NSC 315 Grades.xlsx
+2026-02-26 18:21:58,466 | INFO | Using sheet: NSC 315
+2026-02-26 18:21:58,477 | INFO | Extracted rows: 64 | CA cols used: 3
+2026-02-26 18:21:58,477 | INFO | [29/74] Processing: MIVA-ACC 315 Grades.xlsx
+2026-02-26 18:21:58,486 | INFO | Using sheet: ACC 315
+2026-02-26 18:21:58,505 | INFO | Extracted rows: 21 | CA cols used: 2
+2026-02-26 18:21:58,505 | INFO | [30/74] Processing: MIVA-ACC 317 Grades.xlsx
+2026-02-26 18:21:58,516 | INFO | Using sheet: ACC 317
+2026-02-26 18:21:58,531 | INFO | Extracted rows: 26 | CA cols used: 2
+2026-02-26 18:21:58,531 | INFO | [31/74] Processing: MIVA-CSC 303 Grades(1).xlsx
+2026-02-26 18:21:58,541 | INFO | Using sheet: CSC 303
+2026-02-26 18:21:58,557 | INFO | Extracted rows: 103 | CA cols used: 4
+2026-02-26 18:21:58,557 | INFO | [32/74] Processing: MIVA-CSC 303 Grades.xlsx
+2026-02-26 18:21:58,569 | INFO | Using sheet: CSC 303
+2026-02-26 18:21:58,586 | INFO | Extracted rows: 112 | CA cols used: 4
+2026-02-26 18:21:58,586 | INFO | [33/74] Processing: MIVA-DTS 305 Grades.xlsx
+2026-02-26 18:21:58,592 | INFO | Using sheet: DTS 305
+2026-02-26 18:21:58,603 | INFO | Extracted rows: 55 | CA cols used: 4
+2026-02-26 18:21:58,603 | INFO | [34/74] Processing: MIVA-DTS 317 Grades.xlsx
+2026-02-26 18:21:58,617 | INFO | Using sheet: DTS 317
+2026-02-26 18:21:58,627 | INFO | Extracted rows: 55 | CA cols used: 3
+2026-02-26 18:21:58,627 | INFO | [35/74] Processing: MIVA-DTS 319  Grades.xlsx
+2026-02-26 18:21:58,636 | INFO | Using sheet: DTS 319
+2026-02-26 18:21:58,649 | INFO | Extracted rows: 49 | CA cols used: 3
+2026-02-26 18:21:58,649 | INFO | [36/74] Processing: MIVA-ECO 309 Grades.xlsx
+2026-02-26 18:21:58,658 | INFO | Using sheet: ECO 309
+2026-02-26 18:21:58,676 | INFO | Extracted rows: 184 | CA cols used: 3
+2026-02-26 18:21:58,676 | INFO | [37/74] Processing: MIVA-ECO 311 Grades(1).xlsx
+2026-02-26 18:21:58,683 | INFO | Using sheet: ECO 311
+2026-02-26 18:21:58,693 | INFO | Extracted rows: 17 | CA cols used: 3
+2026-02-26 18:21:58,693 | INFO | [38/74] Processing: MIVA-ECO 311 Grades.xlsx
+2026-02-26 18:21:58,700 | INFO | Using sheet: ECO 311
+2026-02-26 18:21:58,711 | INFO | Extracted rows: 43 | CA cols used: 3
+2026-02-26 18:21:58,711 | INFO | [39/74] Processing: MIVA-NSC 317 Grades.xlsx
+2026-02-26 18:21:58,727 | INFO | Using sheet: NSC 317
+2026-02-26 18:21:58,740 | INFO | Extracted rows: 66 | CA cols used: 3
+2026-02-26 18:21:58,740 | INFO | [40/74] Processing: MIVA-PHS 307 Grades(1).xlsx
+2026-02-26 18:21:58,751 | INFO | Using sheet: PHS 307
+2026-02-26 18:21:58,770 | INFO | Extracted rows: 154 | CA cols used: 3
+2026-02-26 18:21:58,770 | INFO | [41/74] Processing: MIVA-PHS 307 Grades.xlsx
+2026-02-26 18:21:58,782 | INFO | Using sheet: PHS 307
+2026-02-26 18:21:58,803 | INFO | Extracted rows: 195 | CA cols used: 3
+2026-02-26 18:21:58,803 | INFO | [42/74] Processing: MIVA-PHS 313 Grades(1).xlsx
+2026-02-26 18:21:58,836 | INFO | Using sheet: PHS 313
+2026-02-26 18:21:58,868 | INFO | Extracted rows: 165 | CA cols used: 3
+2026-02-26 18:21:58,868 | INFO | [43/74] Processing: MIVA-PHS 313 Grades.xlsx
+2026-02-26 18:21:58,893 | INFO | Using sheet: PHS 313
+2026-02-26 18:21:58,923 | INFO | Extracted rows: 158 | CA cols used: 3
+2026-02-26 18:21:58,924 | INFO | [44/74] Processing: MIVA-PHS 315 Grades.xlsx
+2026-02-26 18:21:58,947 | INFO | Using sheet: PHS 315
+2026-02-26 18:21:58,971 | INFO | Extracted rows: 154 | CA cols used: 3
+2026-02-26 18:21:58,972 | INFO | [45/74] Processing: NSC 301 Grades.xlsx
+2026-02-26 18:21:58,980 | INFO | Using sheet: NSC 301
+2026-02-26 18:21:58,992 | INFO | Extracted rows: 61 | CA cols used: 3
+2026-02-26 18:21:58,992 | INFO | [46/74] Processing: NSC 303 Grades.xlsx
+2026-02-26 18:21:59,017 | INFO | Using sheet: NSC 303
+2026-02-26 18:21:59,058 | INFO | Extracted rows: 213 | CA cols used: 3
+2026-02-26 18:21:59,058 | INFO | [47/74] Processing: NSC 307 Grades.xlsx
+2026-02-26 18:21:59,066 | INFO | Using sheet: NSC 307
+2026-02-26 18:21:59,078 | INFO | Extracted rows: 61 | CA cols used: 3
+2026-02-26 18:21:59,078 | INFO | [48/74] Processing: NSC 309 Grades.xlsx
+2026-02-26 18:21:59,087 | INFO | Using sheet: NSC 309
+2026-02-26 18:21:59,099 | INFO | Extracted rows: 65 | CA cols used: 4
+2026-02-26 18:21:59,099 | INFO | [49/74] Processing: NSC 313 Grades.xlsx
+2026-02-26 18:21:59,107 | INFO | Using sheet: NSC 313
+2026-02-26 18:21:59,120 | INFO | Extracted rows: 63 | CA cols used: 3
+2026-02-26 18:21:59,120 | INFO | [50/74] Processing: NSC 319 Grades.xlsx
+2026-02-26 18:21:59,128 | INFO | Using sheet: NSC 319
+2026-02-26 18:21:59,149 | INFO | Extracted rows: 64 | CA cols used: 4
+2026-02-26 18:21:59,149 | INFO | [51/74] Processing: NSC 403 Grades.xlsx
+2026-02-26 18:21:59,155 | INFO | Using sheet: NSC 403
+2026-02-26 18:21:59,165 | INFO | Extracted rows: 37 | CA cols used: 3
+2026-02-26 18:21:59,165 | INFO | [52/74] Processing: NSC 405 Grades.xlsx
+2026-02-26 18:21:59,176 | INFO | Using sheet: NSC 405
+2026-02-26 18:21:59,190 | INFO | Extracted rows: 12 | CA cols used: 3
+2026-02-26 18:21:59,190 | INFO | [53/74] Processing: NSC 407 Grades.xlsx
+2026-02-26 18:21:59,197 | INFO | Using sheet: NSC 407
+2026-02-26 18:21:59,206 | INFO | Extracted rows: 34 | CA cols used: 4
+2026-02-26 18:21:59,207 | INFO | [54/74] Processing: NSC 409 Grades.xlsx
+2026-02-26 18:21:59,216 | INFO | Using sheet: NSC 409
+2026-02-26 18:21:59,230 | INFO | Extracted rows: 35 | CA cols used: 3
+2026-02-26 18:21:59,230 | INFO | [55/74] Processing: NSC 411 Grades.xlsx
+2026-02-26 18:21:59,236 | INFO | Using sheet: NSC 411
+2026-02-26 18:21:59,245 | INFO | Extracted rows: 33 | CA cols used: 4
+2026-02-26 18:21:59,245 | INFO | [56/74] Processing: NSC 413 Grades.xlsx
+2026-02-26 18:21:59,259 | INFO | Using sheet: NSC 413
+2026-02-26 18:21:59,269 | INFO | Extracted rows: 35 | CA cols used: 3
+2026-02-26 18:21:59,269 | INFO | [57/74] Processing: PAD 301 Grades.xlsx
+2026-02-26 18:21:59,277 | INFO | Using sheet: PAD 301
+2026-02-26 18:21:59,289 | INFO | Extracted rows: 84 | CA cols used: 3
+2026-02-26 18:21:59,289 | INFO | [58/74] Processing: PAD 303 Grades.xlsx
+2026-02-26 18:21:59,299 | INFO | Using sheet: PAD 303
+2026-02-26 18:21:59,315 | INFO | Extracted rows: 84 | CA cols used: 3
+2026-02-26 18:21:59,315 | INFO | [59/74] Processing: PAD 305 Grades.xlsx
+2026-02-26 18:21:59,322 | INFO | Using sheet: PAD 305
+2026-02-26 18:21:59,335 | INFO | Extracted rows: 86 | CA cols used: 3
+2026-02-26 18:21:59,335 | INFO | [60/74] Processing: PAD 307 Grades.xlsx
+2026-02-26 18:21:59,343 | INFO | Using sheet: PAD 307
+2026-02-26 18:21:59,356 | INFO | Extracted rows: 84 | CA cols used: 3
+2026-02-26 18:21:59,356 | INFO | [61/74] Processing: PAD 309 Grades.xlsx
+2026-02-26 18:21:59,373 | INFO | Using sheet: PAD 309
+2026-02-26 18:21:59,385 | INFO | Extracted rows: 85 | CA cols used: 3
+2026-02-26 18:21:59,385 | INFO | [62/74] Processing: PAD 311 Grades.xlsx
+2026-02-26 18:21:59,395 | INFO | Using sheet: PAD 311
+2026-02-26 18:21:59,409 | INFO | Extracted rows: 87 | CA cols used: 3
+2026-02-26 18:21:59,409 | INFO | [63/74] Processing: PAD 313 Grades.xlsx
+2026-02-26 18:21:59,417 | INFO | Using sheet: PAD 313
+2026-02-26 18:21:59,430 | INFO | Extracted rows: 86 | CA cols used: 3
+2026-02-26 18:21:59,430 | INFO | [64/74] Processing: PHA 301 Grades.xlsx
+2026-02-26 18:21:59,438 | INFO | Using sheet: PHA 301
+2026-02-26 18:21:59,451 | INFO | Extracted rows: 64 | CA cols used: 4
+2026-02-26 18:21:59,451 | INFO | [65/74] Processing: PHS 301 Grades.xlsx
+2026-02-26 18:21:59,484 | INFO | Using sheet: PHS 301
+2026-02-26 18:21:59,517 | INFO | Extracted rows: 257 | CA cols used: 3
+2026-02-26 18:21:59,517 | INFO | [66/74] Processing: PHS 303 Grades - Environmental Health.xlsx
+2026-02-26 18:21:59,530 | INFO | Using sheet: PHS 303
+2026-02-26 18:21:59,551 | INFO | Extracted rows: 167 | CA cols used: 3
+2026-02-26 18:21:59,551 | INFO | [67/74] Processing: PHS 305 Grades.xlsx
+2026-02-26 18:21:59,570 | INFO | Using sheet: PHS 305
+2026-02-26 18:21:59,615 | INFO | Extracted rows: 493 | CA cols used: 3
+2026-02-26 18:21:59,615 | INFO | [68/74] Processing: PHS 311 Grades.xlsx
+2026-02-26 18:21:59,630 | INFO | Using sheet: PHS 311
+2026-02-26 18:21:59,651 | INFO | Extracted rows: 178 | CA cols used: 1
+2026-02-26 18:21:59,651 | INFO | [69/74] Processing: PHS 407 Grades.xlsx
+2026-02-26 18:21:59,658 | INFO | Using sheet: PHS 407
+2026-02-26 18:21:59,667 | INFO | Extracted rows: 34 | CA cols used: 4
+2026-02-26 18:21:59,667 | INFO | [70/74] Processing: PHS 409 Grades.xlsx
+2026-02-26 18:21:59,673 | INFO | Using sheet: PHS 409
+2026-02-26 18:21:59,700 | INFO | Extracted rows: 35 | CA cols used: 4
+2026-02-26 18:21:59,700 | INFO | [71/74] Processing: SEN 301 Grades.xlsx
+2026-02-26 18:21:59,727 | INFO | Using sheet: SEN 301
+2026-02-26 18:21:59,745 | INFO | Extracted rows: 107 | CA cols used: 4
+2026-02-26 18:21:59,745 | INFO | [72/74] Processing: SEN 305 Grades.xlsx
+2026-02-26 18:21:59,756 | INFO | Using sheet: SEN 305
+2026-02-26 18:21:59,773 | INFO | Extracted rows: 106 | CA cols used: 3
+2026-02-26 18:21:59,773 | INFO | [73/74] Processing: SEN 311 Grades.xlsx
+2026-02-26 18:21:59,789 | INFO | Using sheet: SEN 311
+2026-02-26 18:21:59,811 | INFO | Extracted rows: 148 | CA cols used: 4
+2026-02-26 18:21:59,812 | INFO | [74/74] Processing: SSC 301 Grades.xlsx
+2026-02-26 18:21:59,827 | INFO | Using sheet: SSC 301
+2026-02-26 18:21:59,839 | INFO | Extracted rows: 43 | CA cols used: 3
+2026-02-26 18:21:59,842 | WARNING | Skipped report written: skipped_workbooks.csv (2 files)
+2026-02-26 18:21:59,859 | INFO | ✅ Consolidation complete. Output rows: 7177 | Output: /Users/researchanddevelopment4/Documents/unifying_gradebook/drive-download-20260224T130230Z-1-001/August 2025 Exams Grade book/JANUARY 2024 COHORT (SEPTEMBER 2024 DE)/consolidated_gradebook.csv

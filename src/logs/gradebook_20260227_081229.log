@@ -1,0 +1,172 @@
+2026-02-27 08:12:29,242 | INFO | Logging initialized | Log file: logs/gradebook_20260227_081229.log
+2026-02-27 08:12:29,243 | INFO | Starting consolidation
+2026-02-27 08:12:29,243 | INFO | Input directory: /Users/researchanddevelopment4/Documents/unifying_gradebook/drive-download-20260224T130230Z-1-001/September 2025 Deferred Exams Grade book/SEPTEMBER 2024 COHORT (MAY 2025 DE)
+2026-02-27 08:12:29,243 | INFO | All .xlsx found: 83 | Eligible after filtering: 83
+2026-02-27 08:12:29,243 | INFO | Gradebook: September 2025 Deferred Exams Grade Book | Cohort Folder: SEPTEMBER 2024 COHORT (MAY 2025 DE)
+2026-02-27 08:12:29,243 | INFO | [1/83] Processing: ACC 201 Grades.xlsx
+2026-02-27 08:12:29,326 | WARNING | Skipping ACC 201 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,326 | INFO | [2/83] Processing: ACC 203 Grades.xlsx
+2026-02-27 08:12:29,335 | WARNING | Skipping ACC 203 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,335 | INFO | [3/83] Processing: ACC 207 Grades.xlsx
+2026-02-27 08:12:29,343 | WARNING | Skipping ACC 207 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,343 | INFO | [4/83] Processing: ANA 201 Grades(1).xlsx
+2026-02-27 08:12:29,400 | WARNING | Skipping ANA 201 Grades(1).xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,400 | INFO | [5/83] Processing: ANA 201 Grades.xlsx
+2026-02-27 08:12:29,449 | WARNING | Skipping ANA 201 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,449 | INFO | [6/83] Processing: ANA 203 Grades.xlsx
+2026-02-27 08:12:29,485 | WARNING | Skipping ANA 203 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,485 | INFO | [7/83] Processing: BCH 201 Grades.xlsx
+2026-02-27 08:12:29,531 | WARNING | Skipping BCH 201 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,531 | INFO | [8/83] Processing: BCH 203 Grades.xlsx
+2026-02-27 08:12:29,571 | WARNING | Skipping BCH 203 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,571 | INFO | [9/83] Processing: BUA 201 Grades.xlsx
+2026-02-27 08:12:29,594 | WARNING | Skipping BUA 201 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,594 | INFO | [10/83] Processing: BUA 203 Grades.xlsx
+2026-02-27 08:12:29,621 | WARNING | Skipping BUA 203 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,621 | INFO | [11/83] Processing: BUA 205 Grades.xlsx
+2026-02-27 08:12:29,651 | WARNING | Skipping BUA 205 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,653 | INFO | [12/83] Processing: CMS 201 Grades.xlsx
+2026-02-27 08:12:29,692 | WARNING | Skipping CMS 201 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,694 | INFO | [13/83] Processing: COS 201 Grades.xlsx
+2026-02-27 08:12:29,821 | WARNING | Skipping COS 201 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,822 | INFO | [14/83] Processing: COS 203 Grades.xlsx
+2026-02-27 08:12:29,883 | WARNING | Skipping COS 203 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,883 | INFO | [15/83] Processing: CSS 201 Grades.xlsx
+2026-02-27 08:12:29,892 | WARNING | Skipping CSS 201 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,892 | INFO | [16/83] Processing: CSS 203 Grades(1).xlsx
+2026-02-27 08:12:29,903 | WARNING | Skipping CSS 203 Grades(1).xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,903 | INFO | [17/83] Processing: CSS 203 Grades.xlsx
+2026-02-27 08:12:29,912 | WARNING | Skipping CSS 203 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,912 | INFO | [18/83] Processing: CSS 205 Grades.xlsx
+2026-02-27 08:12:29,920 | WARNING | Skipping CSS 205 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,920 | INFO | [19/83] Processing: CSS 207 Grades.xlsx
+2026-02-27 08:12:29,929 | WARNING | Skipping CSS 207 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,929 | INFO | [20/83] Processing: CSS 209 Grades.xlsx
+2026-02-27 08:12:29,938 | WARNING | Skipping CSS 209 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,938 | INFO | [21/83] Processing: CYB 201 Grades.xlsx
+2026-02-27 08:12:29,974 | WARNING | Skipping CYB 201 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,974 | INFO | [22/83] Processing: CYB 203 Grades.xlsx
+2026-02-27 08:12:29,992 | WARNING | Skipping CYB 203 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:29,992 | INFO | [23/83] Processing: DTS 201 Grades.xlsx
+2026-02-27 08:12:30,008 | WARNING | Skipping DTS 201 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,008 | INFO | [24/83] Processing: DTS 211 Grades.xlsx
+2026-02-27 08:12:30,024 | WARNING | Skipping DTS 211 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,024 | INFO | [25/83] Processing: ECO 201 Grades(1).xlsx
+2026-02-27 08:12:30,032 | WARNING | Skipping ECO 201 Grades(1).xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,032 | INFO | [26/83] Processing: ECO 201 Grades.xlsx
+2026-02-27 08:12:30,040 | WARNING | Skipping ECO 201 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,040 | INFO | [27/83] Processing: ECO 203 Grades(1).xlsx
+2026-02-27 08:12:30,048 | WARNING | Skipping ECO 203 Grades(1).xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,048 | INFO | [28/83] Processing: ECO 203 Grades.xlsx
+2026-02-27 08:12:30,056 | WARNING | Skipping ECO 203 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,056 | INFO | [29/83] Processing: ECO 205 Grades(1).xlsx
+2026-02-27 08:12:30,070 | WARNING | Skipping ECO 205 Grades(1).xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,070 | INFO | [30/83] Processing: ECO 205 Grades.xlsx
+2026-02-27 08:12:30,078 | WARNING | Skipping ECO 205 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,078 | INFO | [31/83] Processing: ECO 207 Grades(1).xlsx
+2026-02-27 08:12:30,085 | WARNING | Skipping ECO 207 Grades(1).xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,085 | INFO | [32/83] Processing: ECO 207 Grades.xlsx
+2026-02-27 08:12:30,092 | WARNING | Skipping ECO 207 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,092 | INFO | [33/83] Processing: ENT 211 Grades.xlsx
+2026-02-27 08:12:30,229 | WARNING | Skipping ENT 211 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,229 | INFO | [34/83] Processing: ENT 223 Grades.xlsx
+2026-02-27 08:12:30,242 | WARNING | Skipping ENT 223 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,242 | INFO | [35/83] Processing: ENT 225 Grades.xlsx
+2026-02-27 08:12:30,251 | WARNING | Skipping ENT 225 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,251 | INFO | [36/83] Processing: ENT 227 Grades.xlsx
+2026-02-27 08:12:30,258 | WARNING | Skipping ENT 227 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,258 | INFO | [37/83] Processing: IFT 205 Grades.xlsx
+2026-02-27 08:12:30,269 | WARNING | Skipping IFT 205 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,269 | INFO | [38/83] Processing: IFT 211 Grades.xlsx
+2026-02-27 08:12:30,305 | WARNING | Skipping IFT 211 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,305 | INFO | [39/83] Processing: MCB 201 Grades.xlsx
+2026-02-27 08:12:30,327 | WARNING | Skipping MCB 201 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,327 | INFO | [40/83] Processing: MCM 201 Grades.xlsx
+2026-02-27 08:12:30,353 | WARNING | Skipping MCM 201 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,353 | INFO | [41/83] Processing: MCM 203 Grades.xlsx
+2026-02-27 08:12:30,370 | WARNING | Skipping MCM 203 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,370 | INFO | [42/83] Processing: MCM 205 Grades.xlsx
+2026-02-27 08:12:30,385 | WARNING | Skipping MCM 205 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,385 | INFO | [43/83] Processing: MCM 207 Grades.xlsx
+2026-02-27 08:12:30,401 | WARNING | Skipping MCM 207 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,401 | INFO | [44/83] Processing: MCM 209 Grades.xlsx
+2026-02-27 08:12:30,418 | WARNING | Skipping MCM 209 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,418 | INFO | [45/83] Processing: MCM 211 Grades.xlsx
+2026-02-27 08:12:30,436 | WARNING | Skipping MCM 211 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,436 | INFO | [46/83] Processing: MCM 213 Grades.xlsx
+2026-02-27 08:12:30,459 | WARNING | Skipping MCM 213 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,459 | INFO | [47/83] Processing: MCM 215 Grades.xlsx
+2026-02-27 08:12:30,476 | WARNING | Skipping MCM 215 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,476 | INFO | [48/83] Processing: MIVA-ACC 215 Grades.xlsx
+2026-02-27 08:12:30,485 | WARNING | Skipping MIVA-ACC 215 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,485 | INFO | [49/83] Processing: MIVA-ACC 217 Grades.xlsx
+2026-02-27 08:12:30,493 | WARNING | Skipping MIVA-ACC 217 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,493 | INFO | [50/83] Processing: MIVA-BUA 207 Grades(1).xlsx
+2026-02-27 08:12:30,515 | WARNING | Skipping MIVA-BUA 207 Grades(1).xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,515 | INFO | [51/83] Processing: MIVA-BUA 207 Grades.xlsx
+2026-02-27 08:12:30,537 | WARNING | Skipping MIVA-BUA 207 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,537 | INFO | [52/83] Processing: MIVA-BUA 209 Grades(1).xlsx
+2026-02-27 08:12:30,566 | WARNING | Skipping MIVA-BUA 209 Grades(1).xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,566 | INFO | [53/83] Processing: MIVA-BUA 209 Grades.xlsx
+2026-02-27 08:12:30,589 | WARNING | Skipping MIVA-BUA 209 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,589 | INFO | [54/83] Processing: MIVA-CSS 211 Grades.xlsx
+2026-02-27 08:12:30,597 | WARNING | Skipping MIVA-CSS 211 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,597 | INFO | [55/83] Processing: MIVA-CYB 207 Grades.xlsx
+2026-02-27 08:12:30,616 | WARNING | Skipping MIVA-CYB 207 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,616 | INFO | [56/83] Processing: MIVA-ECO 209 Grades(1).xlsx
+2026-02-27 08:12:30,624 | WARNING | Skipping MIVA-ECO 209 Grades(1).xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,624 | INFO | [57/83] Processing: MIVA-ECO 209 Grades.xlsx
+2026-02-27 08:12:30,632 | WARNING | Skipping MIVA-ECO 209 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,632 | INFO | [58/83] Processing: MIVA-ENT 201 Grades.xlsx
+2026-02-27 08:12:30,639 | WARNING | Skipping MIVA-ENT 201 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,639 | INFO | [59/83] Processing: MIVA-ENT 203 Grades.xlsx
+2026-02-27 08:12:30,649 | WARNING | Skipping MIVA-ENT 203 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,649 | INFO | [60/83] Processing: MIVA-ENT 229 Grades.xlsx
+2026-02-27 08:12:30,663 | WARNING | Skipping MIVA-ENT 229 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,663 | INFO | [61/83] Processing: MIVA-IFT 201 Grades.xlsx
+2026-02-27 08:12:30,673 | WARNING | Skipping MIVA-IFT 201 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,673 | INFO | [62/83] Processing: MIVA-NSC 317 Grades.xlsx
+2026-02-27 08:12:30,683 | WARNING | Skipping MIVA-NSC 317 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,683 | INFO | [63/83] Processing: MIVA-PAD211 Grades.xlsx
+2026-02-27 08:12:30,691 | WARNING | Skipping MIVA-PAD211 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,691 | INFO | [64/83] Processing: MIVA-SEN 203 Grades.xlsx
+2026-02-27 08:12:30,709 | WARNING | Skipping MIVA-SEN 203 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,709 | INFO | [65/83] Processing: MTH 201 Grades(1).xlsx
+2026-02-27 08:12:30,772 | WARNING | Skipping MTH 201 Grades(1).xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,772 | INFO | [66/83] Processing: MTH 201 Grades.xlsx
+2026-02-27 08:12:30,830 | WARNING | Skipping MTH 201 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,830 | INFO | [67/83] Processing: MTH 203 Grades.xlsx
+2026-02-27 08:12:30,854 | WARNING | Skipping MTH 203 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,854 | INFO | [68/83] Processing: MTH 205 Grades.xlsx
+2026-02-27 08:12:30,879 | WARNING | Skipping MTH 205 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,879 | INFO | [69/83] Processing: MTH 209 Grades(1).xlsx
+2026-02-27 08:12:30,895 | WARNING | Skipping MTH 209 Grades(1).xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,895 | INFO | [70/83] Processing: MTH 209 Grades.xlsx
+2026-02-27 08:12:30,912 | WARNING | Skipping MTH 209 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,912 | INFO | [71/83] Processing: NSC 201 Grades.xlsx
+2026-02-27 08:12:30,953 | WARNING | Skipping NSC 201 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:30,953 | INFO | [72/83] Processing: NSC 203 Grades.xlsx
+2026-02-27 08:12:31,001 | WARNING | Skipping NSC 203 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:31,001 | INFO | [73/83] Processing: PAD 201 Grades.xlsx
+2026-02-27 08:12:31,019 | WARNING | Skipping PAD 201 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:31,019 | INFO | [74/83] Processing: PAD 203 Grades.xlsx
+2026-02-27 08:12:31,043 | WARNING | Skipping PAD 203 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:31,043 | INFO | [75/83] Processing: PAD 205 Grades.xlsx
+2026-02-27 08:12:31,059 | WARNING | Skipping PAD 205 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:31,059 | INFO | [76/83] Processing: PAD 207 Grades.xlsx
+2026-02-27 08:12:31,080 | WARNING | Skipping PAD 207 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:31,080 | INFO | [77/83] Processing: PAD 209 Grades.xlsx
+2026-02-27 08:12:31,087 | WARNING | Skipping PAD 209 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:31,087 | INFO | [78/83] Processing: PAD 213 Grades.xlsx
+2026-02-27 08:12:31,107 | WARNING | Skipping PAD 213 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:31,107 | INFO | [79/83] Processing: PHS 203 Grades(1).xlsx
+2026-02-27 08:12:31,147 | WARNING | Skipping PHS 203 Grades(1).xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:31,147 | INFO | [80/83] Processing: PHS 203 Grades.xlsx
+2026-02-27 08:12:31,180 | WARNING | Skipping PHS 203 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:31,180 | INFO | [81/83] Processing: PHS 205 Grades.xlsx
+2026-02-27 08:12:31,208 | WARNING | Skipping PHS 205 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:31,208 | INFO | [82/83] Processing: PIO 201 Grades.xlsx
+2026-02-27 08:12:31,260 | WARNING | Skipping PIO 201 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:31,260 | INFO | [83/83] Processing: SEN 201 Grades.xlsx
+2026-02-27 08:12:31,303 | WARNING | Skipping SEN 201 Grades.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-27 08:12:31,309 | WARNING | Skipped report written: /Users/researchanddevelopment4/Documents/unifying_gradebook/drive-download-20260224T130230Z-1-001/September 2025 Deferred Exams Grade book/SEPTEMBER 2024 COHORT (MAY 2025 DE)/skipped_workbooks.csv (83 files)

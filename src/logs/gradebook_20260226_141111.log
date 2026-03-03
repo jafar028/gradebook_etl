@@ -1,0 +1,170 @@
+2026-02-26 14:11:11,770 | INFO | Logging initialized
+2026-02-26 14:11:11,770 | INFO | Log file: logs/gradebook_20260226_141111.log
+2026-02-26 14:11:11,771 | INFO | Starting consolidation
+2026-02-26 14:11:11,771 | INFO | Input directory: /Users/researchanddevelopment4/Documents/unifying_gradebook/drive-download-20260224T130230Z-1-001/April 2025 Exams Grade Book/JANUARY 2024 COHORT (SEPTEMBER 2024 DE)
+2026-02-26 14:11:11,771 | INFO | Files detected: 54
+2026-02-26 14:11:11,771 | INFO | [1/54] Processing April 2025 Grades-ACC202_.xlsx
+2026-02-26 14:11:11,838 | INFO | Using sheet: (ACC 202)
+2026-02-26 14:11:11,856 | INFO | Extracted 37 rows from April 2025 Grades-ACC202_.xlsx
+2026-02-26 14:11:11,856 | INFO | [2/54] Processing April 2025 Grades-ACC204_.xlsx
+2026-02-26 14:11:11,859 | INFO | Using sheet: (ACC 204)
+2026-02-26 14:11:11,870 | INFO | Extracted 39 rows from April 2025 Grades-ACC204_.xlsx
+2026-02-26 14:11:11,870 | INFO | [3/54] Processing April 2025 Grades-ACC206_.xlsx
+2026-02-26 14:11:11,874 | INFO | Using sheet: (ACC 206)
+2026-02-26 14:11:11,886 | INFO | Extracted 39 rows from April 2025 Grades-ACC206_.xlsx
+2026-02-26 14:11:11,886 | INFO | [4/54] Processing April 2025 Grades-ACC212_.xlsx
+2026-02-26 14:11:11,890 | INFO | Using sheet: (ACC 212)
+2026-02-26 14:11:11,902 | INFO | Extracted 38 rows from April 2025 Grades-ACC212_.xlsx
+2026-02-26 14:11:11,902 | INFO | [5/54] Processing April 2025 Grades-ACC216_.xlsx
+2026-02-26 14:11:11,905 | INFO | Using sheet: (ACC 216)
+2026-02-26 14:11:11,917 | INFO | Extracted 38 rows from April 2025 Grades-ACC216_.xlsx
+2026-02-26 14:11:11,917 | INFO | [6/54] Processing April 2025 Grades-BCH202_.xlsx
+2026-02-26 14:11:11,950 | INFO | Using sheet: (BCH 202)
+2026-02-26 14:11:11,987 | INFO | Extracted 231 rows from April 2025 Grades-BCH202_.xlsx
+2026-02-26 14:11:11,987 | INFO | [7/54] Processing April 2025 Grades-BUA 206.xlsx
+2026-02-26 14:11:11,996 | INFO | Using sheet: (BUS 202)
+2026-02-26 14:11:12,024 | INFO | Extracted 161 rows from April 2025 Grades-BUA 206.xlsx
+2026-02-26 14:11:12,024 | INFO | [8/54] Processing April 2025 Grades-BUA202_.xlsx
+2026-02-26 14:11:12,040 | INFO | Using sheet: (BUA 202)
+2026-02-26 14:11:12,066 | INFO | Extracted 156 rows from April 2025 Grades-BUA202_.xlsx
+2026-02-26 14:11:12,067 | INFO | [9/54] Processing April 2025 Grades-BUA204_.xlsx
+2026-02-26 14:11:12,076 | INFO | Using sheet: (BUA 204)
+2026-02-26 14:11:12,102 | INFO | Extracted 153 rows from April 2025 Grades-BUA204_.xlsx
+2026-02-26 14:11:12,102 | INFO | [10/54] Processing April 2025 Grades-BUA216_.xlsx
+2026-02-26 14:11:12,109 | INFO | Using sheet: (BUA 216)
+2026-02-26 14:11:12,139 | INFO | Extracted 158 rows from April 2025 Grades-BUA216_.xlsx
+2026-02-26 14:11:12,139 | INFO | [11/54] Processing April 2025 Grades-BUA218_.xlsx
+2026-02-26 14:11:12,148 | INFO | Using sheet: (BUA 218)
+2026-02-26 14:11:12,174 | INFO | Extracted 158 rows from April 2025 Grades-BUA218_.xlsx
+2026-02-26 14:11:12,174 | INFO | [12/54] Processing April 2025 Grades-COS202_.xlsx
+2026-02-26 14:11:12,197 | INFO | Using sheet: (COS 202)
+2026-02-26 14:11:12,264 | INFO | Extracted 419 rows from April 2025 Grades-COS202_.xlsx
+2026-02-26 14:11:12,265 | INFO | [13/54] Processing April 2025 Grades-CSC204 DTS204_.xlsx
+2026-02-26 14:11:12,278 | INFO | Using sheet: (DTS 204)
+2026-02-26 14:11:12,319 | INFO | Extracted 164 rows from April 2025 Grades-CSC204 DTS204_.xlsx
+2026-02-26 14:11:12,319 | INFO | [14/54] Processing April 2025 Grades-CYB204_.xlsx
+2026-02-26 14:11:12,327 | INFO | Using sheet: (CYB 204)
+2026-02-26 14:11:12,351 | INFO | Extracted 134 rows from April 2025 Grades-CYB204_.xlsx
+2026-02-26 14:11:12,351 | INFO | [15/54] Processing April 2025 Grades-DTS202_.xlsx
+2026-02-26 14:11:12,357 | INFO | Using sheet: (DTS 202)
+2026-02-26 14:11:12,372 | INFO | Extracted 53 rows from April 2025 Grades-DTS202_.xlsx
+2026-02-26 14:11:12,373 | INFO | [16/54] Processing April 2025 Grades-DTS206_.xlsx
+2026-02-26 14:11:12,385 | INFO | Using sheet: (DTS 206)
+2026-02-26 14:11:12,401 | INFO | Extracted 53 rows from April 2025 Grades-DTS206_.xlsx
+2026-02-26 14:11:12,401 | INFO | [17/54] Processing April 2025 Grades-ECO202_.xlsx
+2026-02-26 14:11:12,405 | INFO | Using sheet: (ECO 202)
+2026-02-26 14:11:12,418 | INFO | Extracted 40 rows from April 2025 Grades-ECO202_.xlsx
+2026-02-26 14:11:12,418 | INFO | [18/54] Processing April 2025 Grades-ECO204_.xlsx
+2026-02-26 14:11:12,422 | INFO | Using sheet: (ECO 204)
+2026-02-26 14:11:12,434 | INFO | Extracted 41 rows from April 2025 Grades-ECO204_.xlsx
+2026-02-26 14:11:12,434 | INFO | [19/54] Processing April 2025 Grades-ECO206_.xlsx
+2026-02-26 14:11:12,438 | INFO | Using sheet: (ECO 206)
+2026-02-26 14:11:12,451 | INFO | Extracted 40 rows from April 2025 Grades-ECO206_.xlsx
+2026-02-26 14:11:12,451 | INFO | [20/54] Processing April 2025 Grades-ECO208_.xlsx
+2026-02-26 14:11:12,455 | INFO | Using sheet: (ECO 208)
+2026-02-26 14:11:12,467 | INFO | Extracted 39 rows from April 2025 Grades-ECO208_.xlsx
+2026-02-26 14:11:12,468 | INFO | [21/54] Processing April 2025 Grades-ECO212_.xlsx
+2026-02-26 14:11:12,471 | INFO | Using sheet: (ECO 212)
+2026-02-26 14:11:12,483 | INFO | Extracted 39 rows from April 2025 Grades-ECO212_.xlsx
+2026-02-26 14:11:12,483 | INFO | [22/54] Processing April 2025 Grades-ECO214_.xlsx
+2026-02-26 14:11:12,486 | INFO | Using sheet: (ECO 214)
+2026-02-26 14:11:12,493 | INFO | Extracted 3 rows from April 2025 Grades-ECO214_.xlsx
+2026-02-26 14:11:12,493 | INFO | [23/54] Processing April 2025 Grades-ECO216_.xlsx
+2026-02-26 14:11:12,497 | INFO | Using sheet: (ECO 216)
+2026-02-26 14:11:12,517 | INFO | Extracted 36 rows from April 2025 Grades-ECO216_.xlsx
+2026-02-26 14:11:12,517 | INFO | [24/54] Processing April 2025 Grades-ENT_312.xlsx
+2026-02-26 14:11:12,520 | INFO | Using sheet: (ENT 312)
+2026-02-26 14:11:12,531 | INFO | Extracted 31 rows from April 2025 Grades-ENT_312.xlsx
+2026-02-26 14:11:12,531 | INFO | [25/54] Processing April 2025 Grades-GST212_.xlsx
+2026-02-26 14:11:12,576 | INFO | Using sheet: (GST 212)
+2026-02-26 14:11:12,714 | INFO | Extracted 979 rows from April 2025 Grades-GST212_.xlsx
+2026-02-26 14:11:12,714 | INFO | [26/54] Processing April 2025 Grades-GST224_.xlsx
+2026-02-26 14:11:12,718 | INFO | Using sheet: (GST 224)
+2026-02-26 14:11:12,730 | INFO | Extracted 38 rows from April 2025 Grades-GST224_.xlsx
+2026-02-26 14:11:12,730 | INFO | [27/54] Processing April 2025 Grades-GST312_.xlsx
+2026-02-26 14:11:12,734 | INFO | Using sheet: (GST 312)
+2026-02-26 14:11:12,745 | INFO | Extracted 38 rows from April 2025 Grades-GST312_.xlsx
+2026-02-26 14:11:12,745 | INFO | [28/54] Processing April 2025 Grades-IFT212_.xlsx
+2026-02-26 14:11:12,775 | INFO | Using sheet: (IFT 212)
+2026-02-26 14:11:12,837 | INFO | Extracted 422 rows from April 2025 Grades-IFT212_.xlsx
+2026-02-26 14:11:12,837 | INFO | [29/54] Processing April 2025 Grades-INS_204.xlsx
+2026-02-26 14:11:12,858 | INFO | Using sheet: (INS 204)
+2026-02-26 14:11:12,897 | INFO | Extracted 253 rows from April 2025 Grades-INS_204.xlsx
+2026-02-26 14:11:12,897 | INFO | [30/54] Processing April 2025 Grades-MIVA-NSC316_.xlsx
+2026-02-26 14:11:12,901 | INFO | Using sheet: (NSC)
+2026-02-26 14:11:12,911 | INFO | Extracted 38 rows from April 2025 Grades-MIVA-NSC316_.xlsx
+2026-02-26 14:11:12,911 | INFO | [31/54] Processing April 2025 Grades-MTH202_.xlsx
+2026-02-26 14:11:12,925 | INFO | Using sheet: (MTH 202)
+2026-02-26 14:11:12,969 | INFO | Extracted 228 rows from April 2025 Grades-MTH202_.xlsx
+2026-02-26 14:11:12,969 | INFO | [32/54] Processing April 2025 Grades-MTH204_.xlsx
+2026-02-26 14:11:12,984 | INFO | Using sheet: (MTH 204)
+2026-02-26 14:11:13,024 | INFO | Extracted 247 rows from April 2025 Grades-MTH204_.xlsx
+2026-02-26 14:11:13,024 | INFO | [33/54] Processing April 2025 Grades-NSC302_.xlsx
+2026-02-26 14:11:13,027 | INFO | Using sheet: (NSC 302)
+2026-02-26 14:11:13,047 | INFO | Extracted 37 rows from April 2025 Grades-NSC302_.xlsx
+2026-02-26 14:11:13,047 | INFO | [34/54] Processing April 2025 Grades-NSC306_.xlsx
+2026-02-26 14:11:13,050 | INFO | Using sheet: (NSC 306)
+2026-02-26 14:11:13,061 | INFO | Extracted 41 rows from April 2025 Grades-NSC306_.xlsx
+2026-02-26 14:11:13,061 | INFO | [35/54] Processing April 2025 Grades-NSC308_.xlsx
+2026-02-26 14:11:13,065 | INFO | Using sheet: (NSC 308)
+2026-02-26 14:11:13,076 | INFO | Extracted 38 rows from April 2025 Grades-NSC308_.xlsx
+2026-02-26 14:11:13,076 | INFO | [36/54] Processing April 2025 Grades-NSC312_.xlsx
+2026-02-26 14:11:13,079 | INFO | Using sheet: (NSC 312)
+2026-02-26 14:11:13,089 | INFO | Extracted 35 rows from April 2025 Grades-NSC312_.xlsx
+2026-02-26 14:11:13,089 | INFO | [37/54] Processing April 2025 Grades-NSC314_.xlsx
+2026-02-26 14:11:13,092 | INFO | Using sheet: (NSC 314)
+2026-02-26 14:11:13,103 | INFO | Extracted 37 rows from April 2025 Grades-NSC314_.xlsx
+2026-02-26 14:11:13,103 | INFO | [38/54] Processing April 2025 Grades-PAD202_.xlsx
+2026-02-26 14:11:13,108 | INFO | Using sheet: (PAD 202)
+2026-02-26 14:11:13,124 | INFO | Extracted 90 rows from April 2025 Grades-PAD202_.xlsx
+2026-02-26 14:11:13,124 | INFO | [39/54] Processing April 2025 Grades-PAD204_.xlsx
+2026-02-26 14:11:13,129 | INFO | Using sheet: (PAD 204)
+2026-02-26 14:11:13,144 | INFO | Extracted 89 rows from April 2025 Grades-PAD204_.xlsx
+2026-02-26 14:11:13,145 | INFO | [40/54] Processing April 2025 Grades-PAD206_.xlsx
+2026-02-26 14:11:13,157 | INFO | Using sheet: (PAD 206)
+2026-02-26 14:11:13,173 | INFO | Extracted 88 rows from April 2025 Grades-PAD206_.xlsx
+2026-02-26 14:11:13,173 | INFO | [41/54] Processing April 2025 Grades-PAD208_.xlsx
+2026-02-26 14:11:13,178 | INFO | Using sheet: (PAD 208)
+2026-02-26 14:11:13,193 | INFO | Extracted 89 rows from April 2025 Grades-PAD208_.xlsx
+2026-02-26 14:11:13,193 | INFO | [42/54] Processing April 2025 Grades-PAD212_.xlsx
+2026-02-26 14:11:13,198 | INFO | Using sheet: (PAD 212)
+2026-02-26 14:11:13,214 | INFO | Extracted 89 rows from April 2025 Grades-PAD212_.xlsx
+2026-02-26 14:11:13,214 | INFO | [43/54] Processing April 2025 Grades-PAD214_.xlsx
+2026-02-26 14:11:13,219 | INFO | Using sheet: (PAD 214)
+2026-02-26 14:11:13,234 | INFO | Extracted 91 rows from April 2025 Grades-PAD214_.xlsx
+2026-02-26 14:11:13,234 | INFO | [44/54] Processing April 2025 Grades-PHA302_.xlsx
+2026-02-26 14:11:13,237 | INFO | Using sheet: (PHA 302)
+2026-02-26 14:11:13,248 | INFO | Extracted 37 rows from April 2025 Grades-PHA302_.xlsx
+2026-02-26 14:11:13,248 | INFO | [45/54] Processing April 2025 Grades-PHS202_.xlsx
+2026-02-26 14:11:13,265 | INFO | Using sheet: (PHS 202)
+2026-02-26 14:11:13,294 | INFO | Extracted 235 rows from April 2025 Grades-PHS202_.xlsx
+2026-02-26 14:11:13,295 | INFO | [46/54] Processing April 2025 Grades-PHS204_.xlsx
+2026-02-26 14:11:13,304 | INFO | Using sheet: (PHS 204)
+2026-02-26 14:11:13,333 | INFO | Extracted 234 rows from April 2025 Grades-PHS204_.xlsx
+2026-02-26 14:11:13,333 | INFO | [47/54] Processing April 2025 Grades-PHS206_.xlsx
+2026-02-26 14:11:13,348 | INFO | Using sheet: (PHS 206)
+2026-02-26 14:11:13,373 | INFO | Extracted 168 rows from April 2025 Grades-PHS206_.xlsx
+2026-02-26 14:11:13,373 | INFO | [48/54] Processing April 2025 Grades-PHS208_.xlsx
+2026-02-26 14:11:13,381 | INFO | Using sheet: (PHS 208)
+2026-02-26 14:11:13,406 | INFO | Extracted 168 rows from April 2025 Grades-PHS208_.xlsx
+2026-02-26 14:11:13,406 | INFO | [49/54] Processing April 2025 Grades-PHS210_.xlsx
+2026-02-26 14:11:13,414 | INFO | Using sheet: (PHS 210)
+2026-02-26 14:11:13,444 | INFO | Extracted 169 rows from April 2025 Grades-PHS210_.xlsx
+2026-02-26 14:11:13,444 | INFO | [50/54] Processing April 2025 Grades-PHY202_.xlsx
+2026-02-26 14:11:13,452 | INFO | Using sheet: (PHY 202)
+2026-02-26 14:11:13,474 | INFO | Extracted 110 rows from April 2025 Grades-PHY202_.xlsx
+2026-02-26 14:11:13,474 | INFO | [51/54] Processing April 2025 Grades-PIO212_.xlsx
+2026-02-26 14:11:13,486 | INFO | Using sheet: (PIO 212)
+2026-02-26 14:11:13,526 | INFO | Extracted 235 rows from April 2025 Grades-PIO212_.xlsx
+2026-02-26 14:11:13,526 | INFO | [52/54] Processing April 2025 Grades-SEN206_.xlsx
+2026-02-26 14:11:13,533 | INFO | Using sheet: (SEN 206)
+2026-02-26 14:11:13,555 | INFO | Extracted 105 rows from April 2025 Grades-SEN206_.xlsx
+2026-02-26 14:11:13,555 | INFO | [53/54] Processing April 2025 Grades-SEN212_.xlsx
+2026-02-26 14:11:13,561 | INFO | Using sheet: (SEN 212)
+2026-02-26 14:11:13,578 | INFO | Extracted 78 rows from April 2025 Grades-SEN212_.xlsx
+2026-02-26 14:11:13,579 | INFO | [54/54] Processing April 2025 Grades-SSC202__.xlsx
+2026-02-26 14:11:13,583 | INFO | Using sheet: (SSC 202)
+2026-02-26 14:11:13,595 | INFO | Extracted 40 rows from April 2025 Grades-SSC202__.xlsx
+2026-02-26 14:11:13,615 | INFO | ✅ Consolidation complete.
+2026-02-26 14:11:13,615 | INFO | Output rows: 6846
+2026-02-26 14:11:13,615 | INFO | Output file: consolidated_gradebook.csv

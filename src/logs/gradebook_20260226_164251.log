@@ -1,0 +1,252 @@
+2026-02-26 16:42:51,249 | INFO | Logging initialized | Log file: logs/gradebook_20260226_164251.log
+2026-02-26 16:42:51,249 | INFO | Starting consolidation
+2026-02-26 16:42:51,249 | INFO | Input directory: /Users/researchanddevelopment4/Documents/unifying_gradebook/drive-download-20260224T130230Z-1-001/April 2025 Exams Grade Book/SEPTEMBER 2024 COHORT
+2026-02-26 16:42:51,249 | INFO | All .xlsx found: 50 | Eligible after filtering: 49
+2026-02-26 16:42:51,249 | INFO | Gradebook: April 2025 Exams Grade Book | Cohort Folder: SEPTEMBER 2024 COHORT
+2026-02-26 16:42:51,249 | INFO | [1/49] Processing: April 2025 Grades-ACC102_.xlsx
+2026-02-26 16:42:51,331 | INFO | Using sheet: NEW
+2026-02-26 16:42:51,340 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:51,340 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:51,356 | INFO | Extracted rows: 75
+2026-02-26 16:42:51,356 | INFO | [2/49] Processing: April 2025 Grades-ACC_114_.xlsx
+2026-02-26 16:42:51,360 | INFO | Using sheet: NEW
+2026-02-26 16:42:51,363 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:51,364 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:51,369 | INFO | Extracted rows: 19
+2026-02-26 16:42:51,369 | INFO | [3/49] Processing: April 2025 Grades-AMS102_.xlsx
+2026-02-26 16:42:51,389 | INFO | Using sheet: NEW
+2026-02-26 16:42:51,416 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:51,416 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:51,443 | INFO | Extracted rows: 202
+2026-02-26 16:42:51,443 | INFO | [4/49] Processing: April 2025 Grades-AMS104_.xlsx
+2026-02-26 16:42:51,463 | INFO | Using sheet: NEW
+2026-02-26 16:42:51,489 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:51,489 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:51,516 | INFO | Extracted rows: 225
+2026-02-26 16:42:51,516 | INFO | [5/49] Processing: April 2025 Grades-AMS108_.xlsx
+2026-02-26 16:42:51,532 | INFO | Using sheet: NEW
+2026-02-26 16:42:51,546 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:51,546 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:51,564 | INFO | Extracted rows: 113
+2026-02-26 16:42:51,565 | INFO | [6/49] Processing: April 2025 Grades-ANA204_.xlsx
+2026-02-26 16:42:51,578 | INFO | Using sheet: NEW
+2026-02-26 16:42:51,584 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:51,584 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:51,594 | INFO | Extracted rows: 68
+2026-02-26 16:42:51,594 | INFO | [7/49] Processing: April 2025 Grades-BCH202_.xlsx
+2026-02-26 16:42:51,606 | INFO | Using sheet: NEW
+2026-02-26 16:42:51,618 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:51,618 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:51,637 | INFO | Extracted rows: 247
+2026-02-26 16:42:51,637 | INFO | [8/49] Processing: April 2025 Grades-BIO102_.xlsx
+2026-02-26 16:42:51,647 | INFO | Using sheet: NEW
+2026-02-26 16:42:51,657 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:51,657 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:51,677 | INFO | Extracted rows: 89
+2026-02-26 16:42:51,677 | INFO | [9/49] Processing: April 2025 Grades-BIO108.xlsx
+2026-02-26 16:42:51,686 | INFO | Using sheet: NEW
+2026-02-26 16:42:51,696 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:51,696 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:51,711 | INFO | Extracted rows: 95
+2026-02-26 16:42:51,711 | INFO | [10/49] Processing: April 2025 Grades-BUA102_.xlsx
+2026-02-26 16:42:51,718 | INFO | Using sheet: NEW
+2026-02-26 16:42:51,726 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:51,726 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:51,738 | INFO | Extracted rows: 110
+2026-02-26 16:42:51,738 | INFO | [11/49] Processing: April 2025 Grades-CHM102_.xlsx
+2026-02-26 16:42:51,748 | INFO | Using sheet: NEW
+2026-02-26 16:42:51,759 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:51,759 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:51,780 | INFO | Extracted rows: 94
+2026-02-26 16:42:51,780 | INFO | [12/49] Processing: April 2025 Grades-CHM108_.xlsx
+2026-02-26 16:42:51,789 | INFO | Using sheet: NEW
+2026-02-26 16:42:51,800 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:51,800 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:51,814 | INFO | Extracted rows: 94
+2026-02-26 16:42:51,814 | INFO | [13/49] Processing: April 2025 Grades-CMS102_.xlsx
+2026-02-26 16:42:51,819 | INFO | Using sheet: NEW
+2026-02-26 16:42:51,824 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:51,824 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:51,844 | INFO | Extracted rows: 64
+2026-02-26 16:42:51,844 | INFO | [14/49] Processing: April 2025 Grades-COS102_.xlsx
+2026-02-26 16:42:51,893 | INFO | Using sheet: NEW
+2026-02-26 16:42:51,926 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:51,927 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 10
+2026-02-26 16:42:51,976 | INFO | Extracted rows: 316
+2026-02-26 16:42:51,976 | INFO | [15/49] Processing: April 2025 Grades-CSS102_.xlsx
+2026-02-26 16:42:51,980 | INFO | Using sheet: NEW
+2026-02-26 16:42:51,984 | INFO | Points row detected by text at header-row index: 1 (1-based row: 2)
+2026-02-26 16:42:51,985 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:51,992 | INFO | Extracted rows: 36
+2026-02-26 16:42:51,992 | INFO | [16/49] Processing: April 2025 Grades-CSS104_.xlsx
+2026-02-26 16:42:51,996 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,001 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:52,001 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:52,009 | INFO | Extracted rows: 35
+2026-02-26 16:42:52,009 | INFO | [17/49] Processing: April 2025 Grades-CSS106_.xlsx
+2026-02-26 16:42:52,012 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,017 | INFO | Points row detected by text at header-row index: 1 (1-based row: 2)
+2026-02-26 16:42:52,017 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:52,024 | INFO | Extracted rows: 35
+2026-02-26 16:42:52,024 | INFO | [18/49] Processing: April 2025 Grades-CSS108_.xlsx
+2026-02-26 16:42:52,028 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,033 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:52,033 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:52,040 | INFO | Extracted rows: 35
+2026-02-26 16:42:52,040 | INFO | [19/49] Processing: April 2025 Grades-ECO102_.xlsx
+2026-02-26 16:42:52,059 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,078 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:52,078 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:52,109 | INFO | Extracted rows: 186
+2026-02-26 16:42:52,109 | INFO | [20/49] Processing: April 2025 Grades-ECO104_.xlsx
+2026-02-26 16:42:52,114 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,119 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:52,119 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:52,125 | INFO | Extracted rows: 17
+2026-02-26 16:42:52,125 | INFO | [21/49] Processing: April 2025 Grades-ECO106_.xlsx
+2026-02-26 16:42:52,135 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,146 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:52,146 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:42:52,166 | INFO | Extracted rows: 367
+2026-02-26 16:42:52,166 | INFO | [22/49] Processing: April 2025 Grades-ENT102_.xlsx
+2026-02-26 16:42:52,171 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,175 | INFO | Points row detected by text at header-row index: 1 (1-based row: 2)
+2026-02-26 16:42:52,176 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:52,183 | INFO | Extracted rows: 38
+2026-02-26 16:42:52,183 | INFO | [23/49] Processing: April 2025 Grades-ENT122_.xlsx
+2026-02-26 16:42:52,187 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,192 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:52,192 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:52,199 | INFO | Extracted rows: 37
+2026-02-26 16:42:52,199 | INFO | [24/49] Processing: April 2025 Grades-ENT124_.xlsx
+2026-02-26 16:42:52,203 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,215 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:52,215 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:52,222 | INFO | Extracted rows: 38
+2026-02-26 16:42:52,222 | INFO | [25/49] Processing: April 2025 Grades-ENT126_.xlsx
+2026-02-26 16:42:52,227 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,232 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:52,232 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:52,239 | INFO | Extracted rows: 39
+2026-02-26 16:42:52,239 | INFO | [26/49] Processing: April 2025 Grades-GST122_.xlsx
+2026-02-26 16:42:52,289 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,348 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:52,348 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:52,420 | INFO | Extracted rows: 617
+2026-02-26 16:42:52,420 | INFO | [27/49] Processing: April 2025 Grades-GST212_.xlsx
+2026-02-26 16:42:52,472 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,518 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:52,518 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:52,596 | INFO | Extracted rows: 1052
+2026-02-26 16:42:52,596 | INFO | [28/49] Processing: April 2025 Grades-GST_112.xlsx
+2026-02-26 16:42:52,633 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,669 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:52,670 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:52,726 | INFO | Extracted rows: 771
+2026-02-26 16:42:52,726 | INFO | [29/49] Processing: April 2025 Grades-IFT112_.xlsx
+2026-02-26 16:42:52,730 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,734 | INFO | Points row detected by text at header-row index: 1 (1-based row: 2)
+2026-02-26 16:42:52,734 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:52,741 | INFO | Extracted rows: 23
+2026-02-26 16:42:52,741 | INFO | [30/49] Processing: April 2025 Grades-MCM102_.xlsx
+2026-02-26 16:42:52,745 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,751 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:52,751 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:52,760 | INFO | Extracted rows: 64
+2026-02-26 16:42:52,760 | INFO | [31/49] Processing: April 2025 Grades-MCM104_.xlsx
+2026-02-26 16:42:52,764 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,770 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:52,770 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:52,778 | INFO | Extracted rows: 65
+2026-02-26 16:42:52,778 | INFO | [32/49] Processing: April 2025 Grades-MCM106_.xlsx
+2026-02-26 16:42:52,782 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,788 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:52,788 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:52,796 | INFO | Extracted rows: 64
+2026-02-26 16:42:52,796 | INFO | [33/49] Processing: April 2025 Grades-MCM108_.xlsx
+2026-02-26 16:42:52,801 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,806 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:52,806 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:52,814 | INFO | Extracted rows: 65
+2026-02-26 16:42:52,814 | INFO | [34/49] Processing: April 2025 Grades-MIVA-CSC_106.xlsx
+2026-02-26 16:42:52,853 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,885 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:52,885 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 10
+2026-02-26 16:42:52,933 | INFO | Extracted rows: 328
+2026-02-26 16:42:52,933 | INFO | [35/49] Processing: April 2025 Grades-MIVA-PHS_110.xlsx
+2026-02-26 16:42:52,942 | INFO | Using sheet: NEW
+2026-02-26 16:42:52,952 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:52,952 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:52,966 | INFO | Extracted rows: 94
+2026-02-26 16:42:52,966 | INFO | [36/49] Processing: April 2025 Grades-MTH102_.xlsx
+2026-02-26 16:42:53,002 | INFO | Using sheet: NEW
+2026-02-26 16:42:53,031 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:53,031 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:53,077 | INFO | Extracted rows: 339
+2026-02-26 16:42:53,078 | INFO | [37/49] Processing: April 2025 Grades-NSC202_.xlsx
+2026-02-26 16:42:53,084 | INFO | Using sheet: NEW
+2026-02-26 16:42:53,091 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:53,091 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:53,101 | INFO | Extracted rows: 69
+2026-02-26 16:42:53,101 | INFO | [38/49] Processing: April 2025 Grades-NSC206_.xlsx
+2026-02-26 16:42:53,107 | INFO | Using sheet: NEW
+2026-02-26 16:42:53,114 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:53,114 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:53,124 | INFO | Extracted rows: 69
+2026-02-26 16:42:53,124 | INFO | [39/49] Processing: April 2025 Grades-PAD102_.xlsx
+2026-02-26 16:42:53,128 | INFO | Using sheet: NEW
+2026-02-26 16:42:53,133 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:53,133 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:53,141 | INFO | Extracted rows: 40
+2026-02-26 16:42:53,141 | INFO | [40/49] Processing: April 2025 Grades-PHS112_.xlsx
+2026-02-26 16:42:53,150 | INFO | Using sheet: NEW
+2026-02-26 16:42:53,161 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:53,161 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:53,175 | INFO | Extracted rows: 94
+2026-02-26 16:42:53,175 | INFO | [41/49] Processing: April 2025 Grades-PHS202_.xlsx
+2026-02-26 16:42:53,195 | INFO | Using sheet: NEW
+2026-02-26 16:42:53,207 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:53,207 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:53,226 | INFO | Extracted rows: 249
+2026-02-26 16:42:53,226 | INFO | [42/49] Processing: April 2025 Grades-PHS204_.xlsx
+2026-02-26 16:42:53,237 | INFO | Using sheet: NEW
+2026-02-26 16:42:53,248 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:53,248 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:53,274 | INFO | Extracted rows: 248
+2026-02-26 16:42:53,274 | INFO | [43/49] Processing: April 2025 Grades-PHY102_.xlsx
+2026-02-26 16:42:53,309 | INFO | Using sheet: NEW
+2026-02-26 16:42:53,351 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:53,351 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:53,399 | INFO | Extracted rows: 434
+2026-02-26 16:42:53,399 | INFO | [44/49] Processing: April 2025 Grades-PHY108_.xlsx
+2026-02-26 16:42:53,441 | INFO | Using sheet: NEW
+2026-02-26 16:42:53,480 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:53,480 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:53,537 | INFO | Extracted rows: 434
+2026-02-26 16:42:53,537 | INFO | [45/49] Processing: April 2025 Grades-PIO212_.xlsx
+2026-02-26 16:42:53,550 | INFO | Using sheet: NEW
+2026-02-26 16:42:53,563 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:53,563 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:53,584 | INFO | Extracted rows: 246
+2026-02-26 16:42:53,584 | INFO | [46/49] Processing: April 2025 Grades-POL104_.xlsx
+2026-02-26 16:42:53,593 | INFO | Using sheet: NEW
+2026-02-26 16:42:53,601 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:53,602 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:53,623 | INFO | Extracted rows: 78
+2026-02-26 16:42:53,623 | INFO | [47/49] Processing: April 2025 Grades-PSY102_.xlsx
+2026-02-26 16:42:53,627 | INFO | Using sheet: NEW
+2026-02-26 16:42:53,631 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:53,631 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:53,636 | INFO | Extracted rows: 13
+2026-02-26 16:42:53,636 | INFO | [48/49] Processing: April 2025 Grades-SOC101_.xlsx
+2026-02-26 16:42:53,649 | INFO | Using sheet: NEW
+2026-02-26 16:42:53,662 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:42:53,662 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:53,680 | INFO | Extracted rows: 106
+2026-02-26 16:42:53,680 | INFO | [49/49] Processing: April 2025 Grades-SOC102_.xlsx
+2026-02-26 16:42:53,684 | INFO | Using sheet: NEW
+2026-02-26 16:42:53,689 | INFO | Points row detected by text at header-row index: 1 (1-based row: 2)
+2026-02-26 16:42:53,689 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 9
+2026-02-26 16:42:53,696 | INFO | Extracted rows: 36
+2026-02-26 16:42:53,696 | INFO | No workbooks were skipped.
+2026-02-26 16:42:53,720 | INFO | ✅ Consolidation complete. Output rows: 8272 | Output: /Users/researchanddevelopment4/Documents/unifying_gradebook/drive-download-20260224T130230Z-1-001/April 2025 Exams Grade Book/SEPTEMBER 2024 COHORT/consolidated_gradebook.csv

@@ -1,0 +1,618 @@
+2026-02-26 16:53:21,449 | INFO | Logging initialized | Log file: logs/gradebook_20260226_165321.log
+2026-02-26 16:53:21,450 | INFO | Starting consolidation
+2026-02-26 16:53:21,450 | INFO | Input directory: /Users/researchanddevelopment4/Documents/unifying_gradebook/drive-download-20260224T130230Z-1-001/August 2024 Exams Grade book
+2026-02-26 16:53:21,450 | INFO | All .xlsx found: 131 | Eligible after filtering: 130
+2026-02-26 16:53:21,450 | INFO | Gradebook: August 2024 Exams Grade Book | Cohort Folder: August 2024 Exams Grade book
+2026-02-26 16:53:21,450 | INFO | [1/130] Processing: 2024-08-26T1147_Grades-Introduction_to_Computing.xlsx
+2026-02-26 16:53:21,599 | WARNING | Skipping 2024-08-26T1147_Grades-Introduction_to_Computing.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-26 16:53:21,599 | INFO | [2/130] Processing: 2024-08-26T1230_Grades-_Introductory_Statistics_I_(Descriptive_Statistics).xlsx
+2026-02-26 16:53:21,644 | WARNING | Skipping 2024-08-26T1230_Grades-_Introductory_Statistics_I_(Descriptive_Statistics).xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-26 16:53:21,645 | INFO | [3/130] Processing: 2024-08-26T1244_Grades-_Introduction_to_Web_Technologies_.xlsx
+2026-02-26 16:53:21,654 | INFO | Using sheet: (CSC 106)
+2026-02-26 16:53:21,668 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:21,668 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:21,697 | INFO | Extracted rows: 433
+2026-02-26 16:53:21,697 | INFO | [4/130] Processing: 2024-08-26T1258_Grades-Introduction_to_Problem.xlsx
+2026-02-26 16:53:21,707 | INFO | Using sheet: (CSC 102)
+2026-02-26 16:53:21,717 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:21,718 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:21,750 | INFO | Extracted rows: 435
+2026-02-26 16:53:21,750 | INFO | [5/130] Processing: 2024-08-26T1258_Grades-Introduction_to_Problem_Solving.xlsx
+2026-02-26 16:53:21,776 | WARNING | Skipping 2024-08-26T1258_Grades-Introduction_to_Problem_Solving.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-26 16:53:21,776 | INFO | [6/130] Processing: 2024-08-26T1436_Grades-General_Physics_II.xlsx
+2026-02-26 16:53:21,789 | INFO | Using sheet: (PHY 102)
+2026-02-26 16:53:21,802 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:21,802 | INFO | Detected — CA cols: 4 | Exam idx: 10 | Final Score idx: 12
+2026-02-26 16:53:21,840 | INFO | Extracted rows: 572
+2026-02-26 16:53:21,840 | INFO | [7/130] Processing: 2024-08-26T1456_Grades-_Introduction_to_Statistics_II.xlsx
+2026-02-26 16:53:21,842 | INFO | Using sheet: (SSC 102)
+2026-02-26 16:53:21,846 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:21,846 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:21,852 | INFO | Extracted rows: 38
+2026-02-26 16:53:21,852 | INFO | [8/130] Processing: 2024-08-26T1505_Grades-General_Physics_Practical_II.xlsx
+2026-02-26 16:53:21,863 | INFO | Using sheet: (PHY 108)
+2026-02-26 16:53:21,877 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:21,877 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:21,907 | INFO | Extracted rows: 567
+2026-02-26 16:53:21,907 | INFO | [9/130] Processing: 2024-08-26T1514_Grades-Discrete_Structures.xlsx
+2026-02-26 16:53:21,918 | WARNING | Skipping 2024-08-26T1514_Grades-Discrete_Structures.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-26 16:53:21,918 | INFO | [10/130] Processing: 2024-08-26T1516_Grades-IFT211_.xlsx
+2026-02-26 16:53:21,926 | WARNING | Skipping 2024-08-26T1516_Grades-IFT211_.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-26 16:53:21,926 | INFO | [11/130] Processing: 2024-08-26T1530_Grades-Elementary_Mathematics_(Calculus)II.xlsx
+2026-02-26 16:53:21,948 | WARNING | Skipping 2024-08-26T1530_Grades-Elementary_Mathematics_(Calculus)II.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-26 16:53:21,948 | INFO | [12/130] Processing: 2024-08-26T1542_Grades-Introductory_Mathematics_for_Economists_I.xlsx
+2026-02-26 16:53:21,954 | WARNING | Skipping 2024-08-26T1542_Grades-Introductory_Mathematics_for_Economists_I.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-26 16:53:21,954 | INFO | [13/130] Processing: 2024-08-26T1544_Grades-Principles_of_Economics_II.xlsx
+2026-02-26 16:53:21,961 | INFO | Using sheet: (ECO 102)
+2026-02-26 16:53:21,969 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:21,969 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:21,987 | INFO | Extracted rows: 284
+2026-02-26 16:53:21,987 | INFO | [14/130] Processing: 2024-08-26T1546_Grades-Introductory_Mathematics_for_Economists_II.xlsx
+2026-02-26 16:53:21,989 | INFO | Using sheet: (ECO 104)
+2026-02-26 16:53:21,993 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:21,993 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:21,999 | INFO | Extracted rows: 35
+2026-02-26 16:53:21,999 | INFO | [15/130] Processing: 2024-08-26T1649_Grades-Introduction_to_Accounting_I.xlsx
+2026-02-26 16:53:22,006 | INFO | Using sheet: (ACC 101)
+2026-02-26 16:53:22,014 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,015 | INFO | Detected — CA cols: 3 | Exam idx: 10 | Final Score idx: 12
+2026-02-26 16:53:22,037 | INFO | Extracted rows: 272
+2026-02-26 16:53:22,037 | INFO | [16/130] Processing: 2024-08-26T1656_Grades-ACC102_.xlsx
+2026-02-26 16:53:22,041 | INFO | Using sheet: (ACC 102)
+2026-02-26 16:53:22,054 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,054 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:22,064 | INFO | Extracted rows: 139
+2026-02-26 16:53:22,064 | INFO | [17/130] Processing: 2024-08-26T1717_Grades-_Data_Analytics_in_Accounting_.xlsx
+2026-02-26 16:53:22,068 | WARNING | Skipping 2024-08-26T1717_Grades-_Data_Analytics_in_Accounting_.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-26 16:53:22,068 | INFO | [18/130] Processing: 2024-08-26T1730_Grades-Principles_of_Management_I.xlsx
+2026-02-26 16:53:22,093 | WARNING | Skipping 2024-08-26T1730_Grades-Principles_of_Management_I.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-26 16:53:22,093 | INFO | [19/130] Processing: 2024-08-26T1732_Grades-Principles_of_Management_II.xlsx
+2026-02-26 16:53:22,097 | INFO | Using sheet: (AMS 108)
+2026-02-26 16:53:22,103 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,103 | INFO | Detected — CA cols: 3 | Exam idx: 10 | Final Score idx: 12
+2026-02-26 16:53:22,115 | INFO | Extracted rows: 145
+2026-02-26 16:53:22,115 | INFO | [20/130] Processing: 2024-08-26T1738_Grades-Principles_of_Project_Management.xlsx
+2026-02-26 16:53:22,121 | INFO | Using sheet: (AMS 104)
+2026-02-26 16:53:22,129 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,129 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:22,154 | INFO | Extracted rows: 280
+2026-02-26 16:53:22,154 | INFO | [21/130] Processing: 2024-08-26T1742_Grades-Introduction_to_Business_II.xlsx
+2026-02-26 16:53:22,159 | INFO | Using sheet: (BUA 102)
+2026-02-26 16:53:22,165 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,165 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:22,177 | INFO | Extracted rows: 172
+2026-02-26 16:53:22,177 | INFO | [22/130] Processing: 2024-08-27T0653_Grades-Business_Statistics.xlsx
+2026-02-26 16:53:22,184 | WARNING | Skipping 2024-08-27T0653_Grades-Business_Statistics.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-26 16:53:22,184 | INFO | [23/130] Processing: 2024-08-27T0937_Grades-Communication_in_English_Language_I.xlsx
+2026-02-26 16:53:22,263 | WARNING | Skipping 2024-08-27T0937_Grades-Communication_in_English_Language_I.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-26 16:53:22,263 | INFO | [24/130] Processing: 2024-08-27T0957_Grades-Communication_in_English_Language_II.xlsx
+2026-02-26 16:53:22,278 | INFO | Using sheet: (GST 122)
+2026-02-26 16:53:22,293 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,293 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:22,338 | INFO | Extracted rows: 720
+2026-02-26 16:53:22,338 | INFO | [25/130] Processing: 2024-08-27T1035_Grades-Nigerian_Peoples_and_Culture.xlsx
+2026-02-26 16:53:22,355 | INFO | Using sheet: (GST 112)
+2026-02-26 16:53:22,372 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,372 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:22,421 | INFO | Extracted rows: 885
+2026-02-26 16:53:22,421 | INFO | [26/130] Processing: 2024-08-27T1245_Grades-PHS110_.xlsx
+2026-02-26 16:53:22,426 | INFO | Using sheet: (PHS 110)
+2026-02-26 16:53:22,431 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,431 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:22,441 | INFO | Extracted rows: 137
+2026-02-26 16:53:22,441 | INFO | [27/130] Processing: 2024-08-27T1246_Grades-PHS112_.xlsx
+2026-02-26 16:53:22,446 | INFO | Using sheet: (PHS 112)
+2026-02-26 16:53:22,451 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,451 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:22,461 | INFO | Extracted rows: 138
+2026-02-26 16:53:22,461 | INFO | [28/130] Processing: 2024-08-27T1247_Grades-BIO102_.xlsx
+2026-02-26 16:53:22,466 | INFO | Using sheet: (BIO 102)
+2026-02-26 16:53:22,471 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,471 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:22,482 | INFO | Extracted rows: 137
+2026-02-26 16:53:22,482 | INFO | [29/130] Processing: 2024-08-27T1249_Grades-General_Biology_Practical_II.xlsx
+2026-02-26 16:53:22,486 | INFO | Using sheet: (BIO 108)
+2026-02-26 16:53:22,491 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,491 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:22,501 | INFO | Extracted rows: 135
+2026-02-26 16:53:22,502 | INFO | [30/130] Processing: 2024-08-27T1250_Grades-CHM102_.xlsx
+2026-02-26 16:53:22,506 | INFO | Using sheet: (CHM 102)
+2026-02-26 16:53:22,511 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,511 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:22,529 | INFO | Extracted rows: 137
+2026-02-26 16:53:22,529 | INFO | [31/130] Processing: 2024-08-27T1251_Grades-CHM108_.xlsx
+2026-02-26 16:53:22,533 | INFO | Using sheet: (CHM 108)
+2026-02-26 16:53:22,538 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,538 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:22,549 | INFO | Extracted rows: 137
+2026-02-26 16:53:22,549 | INFO | [32/130] Processing: August 2024 -Corporate_Governance_and_Accounting_Ethics.xlsx
+2026-02-26 16:53:22,552 | INFO | Using sheet: (ACC 203)
+2026-02-26 16:53:22,556 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,556 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:22,561 | INFO | Extracted rows: 17
+2026-02-26 16:53:22,561 | INFO | [33/130] Processing: August 2024 ACC102_.xlsx
+2026-02-26 16:53:22,568 | INFO | Using sheet: (ACC 102)
+2026-02-26 16:53:22,576 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,576 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:22,589 | INFO | Extracted rows: 118
+2026-02-26 16:53:22,589 | INFO | [34/130] Processing: August 2024 ACC215_.xlsx
+2026-02-26 16:53:22,592 | INFO | Using sheet: (ACC 215)
+2026-02-26 16:53:22,596 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,596 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:22,602 | INFO | Extracted rows: 15
+2026-02-26 16:53:22,602 | INFO | [35/130] Processing: August 2024 ACC217_.xlsx
+2026-02-26 16:53:22,605 | INFO | Using sheet: (ACC 217) Cop
+2026-02-26 16:53:22,609 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,609 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:22,615 | INFO | Extracted rows: 16
+2026-02-26 16:53:22,615 | INFO | [36/130] Processing: August 2024 ANA201.xlsx
+2026-02-26 16:53:22,620 | INFO | Using sheet: (ANA 201)
+2026-02-26 16:53:22,627 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,627 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:22,636 | INFO | Extracted rows: 33
+2026-02-26 16:53:22,636 | INFO | [37/130] Processing: August 2024 ANA203.xlsx
+2026-02-26 16:53:22,642 | INFO | Using sheet: (ANA 203)
+2026-02-26 16:53:22,648 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,648 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:22,665 | INFO | Extracted rows: 33
+2026-02-26 16:53:22,665 | INFO | [38/130] Processing: August 2024 ANA204_.xlsx
+2026-02-26 16:53:22,669 | INFO | Using sheet: (ANA 204)
+2026-02-26 16:53:22,673 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,673 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:22,680 | INFO | Extracted rows: 39
+2026-02-26 16:53:22,680 | INFO | [39/130] Processing: August 2024 BCH 201.xlsx
+2026-02-26 16:53:22,686 | WARNING | Skipping August 2024 BCH 201.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-26 16:53:22,686 | INFO | [40/130] Processing: August 2024 BCH203.xlsx
+2026-02-26 16:53:22,690 | INFO | Using sheet: (BCH 203)
+2026-02-26 16:53:22,696 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,696 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:22,705 | INFO | Extracted rows: 33
+2026-02-26 16:53:22,705 | INFO | [41/130] Processing: August 2024 BCH_202_.xlsx
+2026-02-26 16:53:22,708 | INFO | Using sheet: (BCH 202)
+2026-02-26 16:53:22,712 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,712 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:22,718 | INFO | Extracted rows: 39
+2026-02-26 16:53:22,718 | INFO | [42/130] Processing: August 2024 BIO 101.xlsx
+2026-02-26 16:53:22,727 | INFO | Using sheet: (BIO 101)
+2026-02-26 16:53:22,736 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,736 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:22,751 | INFO | Extracted rows: 81
+2026-02-26 16:53:22,751 | INFO | [43/130] Processing: August 2024 BIO102_.xlsx
+2026-02-26 16:53:22,758 | INFO | Using sheet: (BIO 102)
+2026-02-26 16:53:22,772 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,772 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:22,785 | INFO | Extracted rows: 128
+2026-02-26 16:53:22,785 | INFO | [44/130] Processing: August 2024 BIO107.xlsx
+2026-02-26 16:53:22,794 | INFO | Using sheet: (BIO 107)
+2026-02-26 16:53:22,803 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,803 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:22,819 | INFO | Extracted rows: 81
+2026-02-26 16:53:22,821 | INFO | [45/130] Processing: August 2024 BUA201.xlsx
+2026-02-26 16:53:22,826 | INFO | Using sheet: (BUA 201)
+2026-02-26 16:53:22,837 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,837 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:22,847 | INFO | Extracted rows: 84
+2026-02-26 16:53:22,847 | INFO | [46/130] Processing: August 2024 BUA205 may_.xlsx
+2026-02-26 16:53:22,854 | INFO | Using sheet: (BUA 205)
+2026-02-26 16:53:22,861 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,861 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:22,880 | INFO | Extracted rows: 86
+2026-02-26 16:53:22,880 | INFO | [47/130] Processing: August 2024 BUA207.xlsx
+2026-02-26 16:53:22,886 | INFO | Using sheet: (BUA 207)
+2026-02-26 16:53:22,893 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,893 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:22,903 | INFO | Extracted rows: 84
+2026-02-26 16:53:22,903 | INFO | [48/130] Processing: August 2024 BUA209 m.xlsx
+2026-02-26 16:53:22,909 | INFO | Using sheet: (BUA 209)
+2026-02-26 16:53:22,916 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,916 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:22,926 | INFO | Extracted rows: 84
+2026-02-26 16:53:22,926 | INFO | [49/130] Processing: August 2024 Basic_Mathematics.xlsx
+2026-02-26 16:53:22,942 | INFO | Using sheet: (AMS 102) copy
+2026-02-26 16:53:22,965 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:22,965 | INFO | Detected — CA cols: 3 | Exam idx: 10 | Final Score idx: 12
+2026-02-26 16:53:22,992 | INFO | Extracted rows: 242
+2026-02-26 16:53:22,992 | INFO | [50/130] Processing: August 2024 Business_Statistics.xlsx
+2026-02-26 16:53:23,004 | INFO | Using sheet: (ENT 125) May
+2026-02-26 16:53:23,015 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,015 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:23,038 | INFO | Extracted rows: 109
+2026-02-26 16:53:23,038 | INFO | [51/130] Processing: August 2024 CHM 101.xlsx
+2026-02-26 16:53:23,047 | INFO | Using sheet: (CHM 101)
+2026-02-26 16:53:23,056 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,056 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:23,072 | INFO | Extracted rows: 81
+2026-02-26 16:53:23,072 | INFO | [52/130] Processing: August 2024 CHM 107.xlsx
+2026-02-26 16:53:23,081 | INFO | Using sheet: (CHM 107)
+2026-02-26 16:53:23,091 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,091 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:23,106 | INFO | Extracted rows: 83
+2026-02-26 16:53:23,106 | INFO | [53/130] Processing: August 2024 CHM102_.xlsx
+2026-02-26 16:53:23,113 | INFO | Using sheet: (CHM 102)
+2026-02-26 16:53:23,119 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,119 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:23,139 | INFO | Extracted rows: 128
+2026-02-26 16:53:23,139 | INFO | [54/130] Processing: August 2024 CHM108_.xlsx
+2026-02-26 16:53:23,146 | INFO | Using sheet: (CHM 108)
+2026-02-26 16:53:23,152 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,152 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:23,164 | INFO | Extracted rows: 128
+2026-02-26 16:53:23,165 | INFO | [55/130] Processing: August 2024 CSS101_.xlsx
+2026-02-26 16:53:23,169 | INFO | Using sheet: (CSS 101)
+2026-02-26 16:53:23,173 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,173 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:23,180 | INFO | Extracted rows: 22
+2026-02-26 16:53:23,180 | INFO | [56/130] Processing: August 2024 CSS103_.xlsx
+2026-02-26 16:53:23,184 | INFO | Using sheet: (CSS 103)
+2026-02-26 16:53:23,189 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,189 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:23,196 | INFO | Extracted rows: 23
+2026-02-26 16:53:23,196 | INFO | [57/130] Processing: August 2024 CYB201_MAY.xlsx
+2026-02-26 16:53:23,200 | INFO | Using sheet: (CYB 201)
+2026-02-26 16:53:23,206 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,206 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:23,215 | INFO | Extracted rows: 64
+2026-02-26 16:53:23,215 | INFO | [58/130] Processing: August 2024 Communication_in_English_Language_II.xlsx
+2026-02-26 16:53:23,251 | INFO | Using sheet: (GST 122)
+2026-02-26 16:53:23,281 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,282 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:23,345 | INFO | Extracted rows: 680
+2026-02-26 16:53:23,345 | INFO | [59/130] Processing: August 2024 Computer_Programming_I.xlsx
+2026-02-26 16:53:23,359 | INFO | Using sheet: (COS 201)
+2026-02-26 16:53:23,373 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,373 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:23,403 | INFO | Extracted rows: 230
+2026-02-26 16:53:23,403 | INFO | [60/130] Processing: August 2024 Cybercrime_Law_and_Countermeasures may.xlsx
+2026-02-26 16:53:23,409 | INFO | Using sheet: (CYB 203)
+2026-02-26 16:53:23,414 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,414 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:23,423 | INFO | Extracted rows: 63
+2026-02-26 16:53:23,423 | INFO | [61/130] Processing: August 2024 Data_Analytics_in_Accounting_.xlsx
+2026-02-26 16:53:23,426 | INFO | Using sheet: (ACC 207)
+2026-02-26 16:53:23,430 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,430 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:23,436 | INFO | Extracted rows: 16
+2026-02-26 16:53:23,436 | INFO | [62/130] Processing: August 2024 Discrete_Structures_.xlsx
+2026-02-26 16:53:23,461 | INFO | Using sheet: (COS 203)
+2026-02-26 16:53:23,479 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,479 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:23,501 | INFO | Extracted rows: 229
+2026-02-26 16:53:23,501 | INFO | [63/130] Processing: August 2024 ECO201_.xlsx
+2026-02-26 16:53:23,505 | INFO | Using sheet: (ECO 201)
+2026-02-26 16:53:23,508 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,508 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:23,514 | INFO | Extracted rows: 16
+2026-02-26 16:53:23,514 | INFO | [64/130] Processing: August 2024 ECO203_may.xlsx
+2026-02-26 16:53:23,517 | INFO | Using sheet: (ECO 203)
+2026-02-26 16:53:23,521 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,521 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:23,526 | INFO | Extracted rows: 15
+2026-02-26 16:53:23,526 | INFO | [65/130] Processing: August 2024 ECO209__.xlsx
+2026-02-26 16:53:23,529 | INFO | Using sheet: (ECO 209)
+2026-02-26 16:53:23,533 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,534 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:23,547 | INFO | Extracted rows: 16
+2026-02-26 16:53:23,547 | INFO | [66/130] Processing: August 2024 ENT121_.xlsx
+2026-02-26 16:53:23,552 | INFO | Using sheet: (ENT 121)
+2026-02-26 16:53:23,556 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,557 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:23,564 | INFO | Extracted rows: 23
+2026-02-26 16:53:23,564 | INFO | [67/130] Processing: August 2024 ENT123_.xlsx
+2026-02-26 16:53:23,568 | INFO | Using sheet: (ENT 123)
+2026-02-26 16:53:23,572 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,572 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 11
+2026-02-26 16:53:23,579 | INFO | Extracted rows: 22
+2026-02-26 16:53:23,579 | INFO | [68/130] Processing: August 2024 Elementary_Mathematics_Calculus.xlsx
+2026-02-26 16:53:23,598 | INFO | Using sheet: (MTH 102)
+2026-02-26 16:53:23,619 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,619 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:23,662 | INFO | Extracted rows: 409
+2026-02-26 16:53:23,662 | INFO | [69/130] Processing: August 2024 Entrepreneurship_and_Innovation_.xlsx
+2026-02-26 16:53:23,687 | INFO | Using sheet: (ENT 211)
+2026-02-26 16:53:23,713 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,713 | INFO | Detected — CA cols: 3 | Exam idx: 10 | Final Score idx: 12
+2026-02-26 16:53:23,763 | INFO | Extracted rows: 450
+2026-02-26 16:53:23,763 | INFO | [70/130] Processing: August 2024 Financial_Accounting_I.xlsx
+2026-02-26 16:53:23,768 | INFO | Using sheet: (ACC 201)
+2026-02-26 16:53:23,773 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,773 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:23,780 | INFO | Extracted rows: 35
+2026-02-26 16:53:23,780 | INFO | [71/130] Processing: August 2024 Foundations_of_Professional_Nursing_Practice__II.xlsx
+2026-02-26 16:53:23,783 | INFO | Using sheet: (NSC 202)
+2026-02-26 16:53:23,787 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,787 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:23,794 | INFO | Extracted rows: 40
+2026-02-26 16:53:23,794 | INFO | [72/130] Processing: August 2024 GST 125.xlsx
+2026-02-26 16:53:23,834 | INFO | Using sheet: (GST 125)
+2026-02-26 16:53:23,867 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,867 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:23,918 | INFO | Extracted rows: 104
+2026-02-26 16:53:23,919 | INFO | [73/130] Processing: August 2024 GST 127.xlsx
+2026-02-26 16:53:23,956 | INFO | Using sheet: (GST 127)
+2026-02-26 16:53:23,999 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:23,999 | INFO | Detected — CA cols: 4 | Exam idx: 10 | Final Score idx: 12
+2026-02-26 16:53:24,055 | INFO | Extracted rows: 114
+2026-02-26 16:53:24,055 | INFO | [74/130] Processing: August 2024 GST212_.xlsx
+2026-02-26 16:53:24,059 | INFO | Using sheet: (GST 212)
+2026-02-26 16:53:24,063 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:24,063 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:24,070 | INFO | Extracted rows: 39
+2026-02-26 16:53:24,070 | INFO | [75/130] Processing: August 2024 General_Biology_Practical_II.xlsx
+2026-02-26 16:53:24,076 | INFO | Using sheet: (BIO 108)
+2026-02-26 16:53:24,083 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:24,083 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:24,096 | INFO | Extracted rows: 126
+2026-02-26 16:53:24,096 | INFO | [76/130] Processing: August 2024 General_Physics_I.xlsx
+2026-02-26 16:53:24,137 | INFO | Using sheet: (PHY 101)
+2026-02-26 16:53:24,173 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:24,173 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:24,236 | INFO | Extracted rows: 281
+2026-02-26 16:53:24,236 | INFO | [77/130] Processing: August 2024 General_Physics_II.xlsx
+2026-02-26 16:53:24,261 | INFO | Using sheet: (PHY 102)
+2026-02-26 16:53:24,285 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:24,285 | INFO | Detected — CA cols: 4 | Exam idx: 10 | Final Score idx: 12
+2026-02-26 16:53:24,339 | INFO | Extracted rows: 546
+2026-02-26 16:53:24,339 | INFO | [78/130] Processing: August 2024 General_Physics_Practical_II.xlsx
+2026-02-26 16:53:24,362 | INFO | Using sheet: (PHY 108)
+2026-02-26 16:53:24,384 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:24,384 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:24,432 | INFO | Extracted rows: 539
+2026-02-26 16:53:24,432 | INFO | [79/130] Processing: August 2024 Grades-Communication_in_English_Language_I.xlsx
+2026-02-26 16:53:24,493 | INFO | Using sheet: (GST 111)
+2026-02-26 16:53:24,546 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:24,546 | INFO | Detected — CA cols: 4 | Exam idx: 10 | Final Score idx: 12
+2026-02-26 16:53:24,628 | INFO | Extracted rows: 452
+2026-02-26 16:53:24,628 | INFO | [80/130] Processing: August 2024 Grades-ECO207_.xlsx
+2026-02-26 16:53:24,631 | INFO | Using sheet: (ECO 207)
+2026-02-26 16:53:24,634 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:24,634 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:24,639 | INFO | Extracted rows: 13
+2026-02-26 16:53:24,639 | INFO | [81/130] Processing: August 2024 IFT211__.xlsx
+2026-02-26 16:53:24,648 | INFO | Using sheet: (IFT 211)
+2026-02-26 16:53:24,664 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:24,664 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:24,679 | INFO | Extracted rows: 140
+2026-02-26 16:53:24,679 | INFO | [82/130] Processing: August 2024 Introduction to data science MAY.xlsx
+2026-02-26 16:53:24,683 | INFO | Using sheet: (DTS 201)
+2026-02-26 16:53:24,687 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:24,687 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:24,694 | INFO | Extracted rows: 29
+2026-02-26 16:53:24,694 | INFO | [83/130] Processing: August 2024 Introduction_to_Accounting_I.xlsx
+2026-02-26 16:53:24,716 | INFO | Using sheet: (ACC 101) May
+2026-02-26 16:53:24,738 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:24,738 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:24,781 | INFO | Extracted rows: 272
+2026-02-26 16:53:24,781 | INFO | [84/130] Processing: August 2024 Introduction_to_Business_I.xlsx
+2026-02-26 16:53:24,800 | INFO | Using sheet: (BUA 101)
+2026-02-26 16:53:24,820 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:24,821 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:24,855 | INFO | Extracted rows: 78
+2026-02-26 16:53:24,855 | INFO | [85/130] Processing: August 2024 Introduction_to_Business_II(1).xlsx
+2026-02-26 16:53:24,864 | INFO | Using sheet: (BUA 102)
+2026-02-26 16:53:24,873 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:24,873 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:24,889 | INFO | Extracted rows: 159
+2026-02-26 16:53:24,889 | INFO | [86/130] Processing: August 2024 Introduction_to_Business_II.xlsx
+2026-02-26 16:53:24,898 | INFO | Using sheet: (BUA 102)
+2026-02-26 16:53:24,914 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:24,914 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:24,930 | INFO | Extracted rows: 158
+2026-02-26 16:53:24,930 | INFO | [87/130] Processing: August 2024 Introduction_to_Computing.xlsx
+2026-02-26 16:53:25,034 | INFO | Using sheet: (COS 101)
+2026-02-26 16:53:25,146 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:25,146 | INFO | Detected — CA cols: 5 | Exam idx: 11 | Final Score idx: 14
+2026-02-26 16:53:25,266 | INFO | Extracted rows: 447
+2026-02-26 16:53:25,266 | INFO | [88/130] Processing: August 2024 Introduction_to_Finance.xlsx
+2026-02-26 16:53:25,270 | INFO | Using sheet: (FIN 101)
+2026-02-26 16:53:25,282 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:25,282 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:25,289 | INFO | Extracted rows: 9
+2026-02-26 16:53:25,289 | INFO | [89/130] Processing: August 2024 Introduction_to_Political_Science.xlsx
+2026-02-26 16:53:25,300 | INFO | Using sheet: (POL 101)
+2026-02-26 16:53:25,312 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:25,313 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:25,330 | INFO | Extracted rows: 58
+2026-02-26 16:53:25,330 | INFO | [90/130] Processing: August 2024 Introduction_to_Problem_Solving.xlsx
+2026-02-26 16:53:25,361 | INFO | Using sheet: (COS 102)
+2026-02-26 16:53:25,386 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:25,386 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:25,429 | INFO | Extracted rows: 435
+2026-02-26 16:53:25,429 | INFO | [91/130] Processing: August 2024 Introduction_to_Psychology.xlsx
+2026-02-26 16:53:25,445 | INFO | Using sheet: (PSY 101)
+2026-02-26 16:53:25,452 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:25,452 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:25,463 | INFO | Extracted rows: 22
+2026-02-26 16:53:25,463 | INFO | [92/130] Processing: August 2024 Introduction_to_R_Programming_MAY.xlsx
+2026-02-26 16:53:25,467 | INFO | Using sheet: (DTS 211)
+2026-02-26 16:53:25,471 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:25,471 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:25,478 | INFO | Extracted rows: 29
+2026-02-26 16:53:25,478 | INFO | [93/130] Processing: August 2024 Introduction_to_Software_Engineering may.xlsx
+2026-02-26 16:53:25,489 | INFO | Using sheet: (SEN 201)
+2026-02-26 16:53:25,501 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:25,501 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:25,529 | INFO | Extracted rows: 207
+2026-02-26 16:53:25,529 | INFO | [94/130] Processing: August 2024 Introduction_to_Statistics_II.xlsx
+2026-02-26 16:53:25,538 | INFO | Using sheet: (SSC 102)
+2026-02-26 16:53:25,548 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:25,548 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:25,564 | INFO | Extracted rows: 36
+2026-02-26 16:53:25,564 | INFO | [95/130] Processing: August 2024 Introduction_to_Web_Technologies_.xlsx
+2026-02-26 16:53:25,584 | INFO | Using sheet: (CSC 106)
+2026-02-26 16:53:25,604 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:25,604 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:25,649 | INFO | Extracted rows: 433
+2026-02-26 16:53:25,649 | INFO | [96/130] Processing: August 2024 Introductory_Mathematics_for_Economists_I.xlsx
+2026-02-26 16:53:25,654 | INFO | Using sheet: (ECO 103)
+2026-02-26 16:53:25,659 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:25,659 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:25,667 | INFO | Extracted rows: 14
+2026-02-26 16:53:25,667 | INFO | [97/130] Processing: August 2024 Introductory_Mathematics_for_Economists_II.xlsx
+2026-02-26 16:53:25,671 | INFO | Using sheet: (ECO 104)
+2026-02-26 16:53:25,675 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:25,676 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:25,682 | INFO | Extracted rows: 34
+2026-02-26 16:53:25,682 | INFO | [98/130] Processing: August 2024 Introductory_Statistics_.xlsx
+2026-02-26 16:53:25,725 | INFO | Using sheet: (STA 111)
+2026-02-26 16:53:25,760 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:25,760 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:25,821 | INFO | Extracted rows: 212
+2026-02-26 16:53:25,821 | INFO | [99/130] Processing: August 2024 Linear_Algebra_I may.xlsx
+2026-02-26 16:53:25,827 | INFO | Using sheet: (MTH 205)
+2026-02-26 16:53:25,834 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:25,834 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:25,843 | INFO | Extracted rows: 64
+2026-02-26 16:53:25,843 | INFO | [100/130] Processing: August 2024 MTH 101.xlsx
+2026-02-26 16:53:25,884 | INFO | Using sheet: (MTH 101)
+2026-02-26 16:53:25,919 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:25,919 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:25,982 | INFO | Extracted rows: 282
+2026-02-26 16:53:25,982 | INFO | [101/130] Processing: August 2024 MTH203__.xlsx
+2026-02-26 16:53:25,987 | INFO | Using sheet: (MTH 203)
+2026-02-26 16:53:25,992 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:25,992 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:25,999 | INFO | Extracted rows: 29
+2026-02-26 16:53:25,999 | INFO | [102/130] Processing: August 2024 MTH209_ may.xlsx
+2026-02-26 16:53:26,003 | INFO | Using sheet: (MTH 209) COPY
+2026-02-26 16:53:26,007 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,008 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:26,015 | INFO | Extracted rows: 29
+2026-02-26 16:53:26,015 | INFO | [103/130] Processing: August 2024 Mathematical_Methods_I.xlsx
+2026-02-26 16:53:26,025 | INFO | Using sheet: (MTH 201)
+2026-02-26 16:53:26,036 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,036 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:26,054 | INFO | Extracted rows: 189
+2026-02-26 16:53:26,054 | INFO | [104/130] Processing: August 2024 NSC201.xlsx
+2026-02-26 16:53:26,066 | INFO | Using sheet: (NSC 201)
+2026-02-26 16:53:26,071 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,071 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:26,080 | INFO | Extracted rows: 33
+2026-02-26 16:53:26,080 | INFO | [105/130] Processing: August 2024 NSC203.xlsx
+2026-02-26 16:53:26,085 | INFO | Using sheet: (NSC 203)
+2026-02-26 16:53:26,091 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,091 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:26,099 | INFO | Extracted rows: 33
+2026-02-26 16:53:26,099 | INFO | [106/130] Processing: August 2024 NSC206_.xlsx
+2026-02-26 16:53:26,102 | INFO | Using sheet: (NSC 206)
+2026-02-26 16:53:26,106 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,106 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:26,113 | INFO | Extracted rows: 40
+2026-02-26 16:53:26,113 | INFO | [107/130] Processing: August 2024 Nigerian_Peoples_and_Culture.xlsx
+2026-02-26 16:53:26,146 | INFO | Using sheet: (GST 112)
+2026-02-26 16:53:26,185 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,185 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:26,253 | INFO | Extracted rows: 834
+2026-02-26 16:53:26,258 | INFO | [108/130] Processing: August 2024 Organisations.xlsx
+2026-02-26 16:53:26,260 | WARNING | Skipping August 2024 Organisations.xlsx — No usable sheet found (need NEW or a sheet starting with '(' and not 'Grades')
+2026-02-26 16:53:26,263 | INFO | [109/130] Processing: August 2024 PAD101_.xlsx
+2026-02-26 16:53:26,273 | INFO | Using sheet: (PAD 101)
+2026-02-26 16:53:26,283 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,284 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:26,299 | INFO | Extracted rows: 36
+2026-02-26 16:53:26,299 | INFO | [110/130] Processing: August 2024 PAD102.xlsx
+2026-02-26 16:53:26,304 | INFO | Using sheet: (PAD 102)
+2026-02-26 16:53:26,309 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,309 | INFO | Detected — CA cols: 3 | Exam idx: 10 | Final Score idx: 12
+2026-02-26 16:53:26,317 | INFO | Extracted rows: 5
+2026-02-26 16:53:26,317 | INFO | [111/130] Processing: August 2024 PAD201__.xlsx
+2026-02-26 16:53:26,321 | INFO | Using sheet: (PAD 201)
+2026-02-26 16:53:26,326 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,326 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:26,334 | INFO | Extracted rows: 37
+2026-02-26 16:53:26,334 | INFO | [112/130] Processing: August 2024 PAD203_ may.xlsx
+2026-02-26 16:53:26,337 | INFO | Using sheet: (PAD 203)
+2026-02-26 16:53:26,350 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,350 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:26,357 | INFO | Extracted rows: 37
+2026-02-26 16:53:26,357 | INFO | [113/130] Processing: August 2024 PAD205_may.xlsx
+2026-02-26 16:53:26,360 | INFO | Using sheet: (PAD 205)
+2026-02-26 16:53:26,365 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,365 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:26,372 | INFO | Extracted rows: 35
+2026-02-26 16:53:26,372 | INFO | [114/130] Processing: August 2024 PAD207_may_.xlsx
+2026-02-26 16:53:26,376 | INFO | Using sheet: (Copy PAD 207)
+2026-02-26 16:53:26,381 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,381 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:26,388 | INFO | Extracted rows: 37
+2026-02-26 16:53:26,388 | INFO | [115/130] Processing: August 2024 PAD213_.xlsx
+2026-02-26 16:53:26,391 | INFO | Using sheet: (PAD 213)
+2026-02-26 16:53:26,396 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,396 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:26,402 | INFO | Extracted rows: 36
+2026-02-26 16:53:26,402 | INFO | [116/130] Processing: August 2024 PHS110_.xlsx
+2026-02-26 16:53:26,408 | INFO | Using sheet: (PHS 110)
+2026-02-26 16:53:26,415 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,415 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:26,427 | INFO | Extracted rows: 128
+2026-02-26 16:53:26,427 | INFO | [117/130] Processing: August 2024 PHS112_.xlsx
+2026-02-26 16:53:26,434 | INFO | Using sheet: (PHS 112)
+2026-02-26 16:53:26,441 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,441 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:26,461 | INFO | Extracted rows: 129
+2026-02-26 16:53:26,461 | INFO | [118/130] Processing: August 2024 PHY_107_.xlsx
+2026-02-26 16:53:26,495 | INFO | Using sheet: (PHY 107)
+2026-02-26 16:53:26,531 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,531 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:26,596 | INFO | Extracted rows: 278
+2026-02-26 16:53:26,596 | INFO | [119/130] Processing: August 2024 PIO 201.xlsx
+2026-02-26 16:53:26,602 | INFO | Using sheet: (PIO 201)
+2026-02-26 16:53:26,608 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,608 | INFO | Detected — CA cols: 4 | Exam idx: 10 | Final Score idx: 12
+2026-02-26 16:53:26,617 | INFO | Extracted rows: 33
+2026-02-26 16:53:26,617 | INFO | [120/130] Processing: August 2024 PIO212_.xlsx
+2026-02-26 16:53:26,620 | INFO | Using sheet: (PIO 212)
+2026-02-26 16:53:26,624 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,624 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:26,631 | INFO | Extracted rows: 39
+2026-02-26 16:53:26,631 | INFO | [121/130] Processing: August 2024 Principles_of_Economics_I.xlsx
+2026-02-26 16:53:26,658 | INFO | Using sheet: (ECO 101)
+2026-02-26 16:53:26,679 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,679 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:26,710 | INFO | Extracted rows: 148
+2026-02-26 16:53:26,711 | INFO | [122/130] Processing: August 2024 Principles_of_Economics_II.xlsx
+2026-02-26 16:53:26,723 | INFO | Using sheet: (ECO 102)
+2026-02-26 16:53:26,743 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,743 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:26,766 | INFO | Extracted rows: 257
+2026-02-26 16:53:26,766 | INFO | [123/130] Processing: August 2024 Principles_of_Management_I.xlsx
+2026-02-26 16:53:26,784 | INFO | Using sheet: (AMS 101)
+2026-02-26 16:53:26,805 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,805 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:26,847 | INFO | Extracted rows: 135
+2026-02-26 16:53:26,847 | INFO | [124/130] Processing: August 2024 Principles_of_Management_II.xlsx
+2026-02-26 16:53:26,858 | INFO | Using sheet: (AMS 108)
+2026-02-26 16:53:26,870 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,870 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:26,889 | INFO | Extracted rows: 134
+2026-02-26 16:53:26,889 | INFO | [125/130] Processing: August 2024 Principles_of_Project_Management.xlsx
+2026-02-26 16:53:26,901 | INFO | Using sheet: (AMS 104)
+2026-02-26 16:53:26,914 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,914 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:26,945 | INFO | Extracted rows: 253
+2026-02-26 16:53:26,945 | INFO | [126/130] Processing: August 2024 SOC101_.xlsx
+2026-02-26 16:53:26,954 | INFO | Using sheet: (SOC 101)
+2026-02-26 16:53:26,963 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,964 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:26,977 | INFO | Extracted rows: 24
+2026-02-26 16:53:26,977 | INFO | [127/130] Processing: August 2024 Software_Requirements_Engineering_.xlsx
+2026-02-26 16:53:26,982 | INFO | Using sheet: (SEN 203)
+2026-02-26 16:53:26,989 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:26,989 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:26,999 | INFO | Extracted rows: 75
+2026-02-26 16:53:26,999 | INFO | [128/130] Processing: August 2024 Structure_of_the_Nigerian_Economy may.xlsx
+2026-02-26 16:53:27,003 | INFO | Using sheet: (ECO 205) copy
+2026-02-26 16:53:27,007 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:27,008 | INFO | Detected — CA cols: 2 | Exam idx: 8 | Final Score idx: 10
+2026-02-26 16:53:27,014 | INFO | Extracted rows: 19
+2026-02-26 16:53:27,014 | INFO | [129/130] Processing: August 2024 Use_of_Library_Study_Skills_and_ICT.xlsx
+2026-02-26 16:53:27,114 | INFO | Using sheet: (GST 121)
+2026-02-26 16:53:27,204 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:27,204 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:27,319 | INFO | Extracted rows: 428
+2026-02-26 16:53:27,319 | INFO | [130/130] Processing: August BCH201.xlsx
+2026-02-26 16:53:27,325 | INFO | Using sheet: (BCH 201)
+2026-02-26 16:53:27,331 | INFO | Points row detected by text at header-row index: 2 (1-based row: 3)
+2026-02-26 16:53:27,331 | INFO | Detected — CA cols: 3 | Exam idx: 9 | Final Score idx: 11
+2026-02-26 16:53:27,340 | INFO | Extracted rows: 33
+2026-02-26 16:53:27,343 | WARNING | Skipped report written: /Users/researchanddevelopment4/Documents/unifying_gradebook/drive-download-20260224T130230Z-1-001/August 2024 Exams Grade book/skipped_workbooks.csv (13 files)
+2026-02-26 16:53:27,390 | INFO | ✅ Consolidation complete. Output rows: 18748 | Output: /Users/researchanddevelopment4/Documents/unifying_gradebook/drive-download-20260224T130230Z-1-001/August 2024 Exams Grade book/consolidated_gradebook.csv
